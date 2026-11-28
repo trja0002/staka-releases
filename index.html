@@ -24,10 +24,26 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="./assets/site-BcvEPuai.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/site-DzpN8Mh1.css">
+    <script>
+      // Stängd banderoll döljs före första målningen (valet sparas av site.js).
+      try {
+        if (localStorage.getItem('staka-site-banner') === 'alpha-v1')
+          document.documentElement.classList.add('banner-closed');
+      } catch {}
+    </script>
+    <script type="module" crossorigin src="./assets/site-Vsg56a2j.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/site-C0VmnDnc.css">
   </head>
   <body class="draft-a">
+    <div class="banner" data-banner role="note" aria-label="Om versionen">
+      <p>
+        <strong><span data-name>Skare</span> är i tidig alpha</strong> och ändras snabbt. Källkoden
+        släpps under MIT när vi når version 1, så att kodbasen hunnit bli stabil.
+      </p>
+      <button type="button" class="banner-close" data-banner-close aria-label="Stäng meddelandet">
+        ×
+      </button>
+    </div>
     <header class="top">
       <a class="brand" href="#hjalte"
         ><img src="media/skare-sidhuvud.svg" alt="Skare" width="172" height="66"
@@ -35,6 +51,7 @@
       <nav aria-label="Sektioner">
         <a href="#sa-funkar-det">Så fungerar det</a><a href="#gratis">Gratis</a
         ><a href="#bryggan">Bryggan</a><a href="#fragor">Frågor</a
+        ><a class="keep" href="nyheter.html">Nyheter</a
         ><a class="keep" href="galleri.html">Galleri</a
         ><a href="#ladda-ned" class="pill">Ladda ned</a>
       </nav>
@@ -307,6 +324,20 @@
         </ol>
       </section>
 
+      <section id="nytt" class="news-teaser">
+        <div class="nt-head">
+          <p class="eyebrow">Nytt i 0.4.0 · <time datetime="2026-11-28">28 november 2026</time></p>
+          <h2>Snabbare och finare.</h2>
+          <a class="nt-more" href="nyheter.html">Alla nyheter och vad som är på gång</a>
+        </div>
+        <ul>
+          <li>Menyerna svarar direkt, och du byter bana utan omstart.</li>
+          <li>Nytt ljus, och en grafiknivå som väljs efter din dator.</li>
+          <li>Passbiblioteket efter längd, och tolv nya banor i Granskogen.</li>
+          <li>Åkare, djur och händelser är olika varje gång du åker.</li>
+        </ul>
+      </section>
+
       <section id="ladda-ned" class="download">
         <p class="eyebrow">Ladda ned</p>
         <h2>Hämta <span data-name>Skare</span>.</h2>
@@ -318,7 +349,8 @@
         <p class="small" data-download-hint>macOS 13 eller senare, Apple Silicon och Intel.</p>
         <p class="small"><a data-download-other hidden href="#installera"></a></p>
         <p class="small">
-          Version 0.4.0 · gratis och öppen källkod (MIT) · appen är inte signerad, se guiden nedan.
+          Version 0.4.0 · gratis · källkoden släpps under MIT vid version 1 · appen är inte
+          signerad, se guiden nedan.
         </p>
       </section>
 
@@ -401,8 +433,8 @@
         <details>
           <summary>Är källkoden öppen?</summary>
           <p>
-            Den ska bli det <span class="soon">kommer</span>. Licensen är inte vald och koden är
-            inte publicerad ännu.
+            Inte än. Källkoden släpps under MIT-licensen när vi når version 1, så att kodbasen
+            hunnit bli stabil. Appen är gratis att ladda ned redan nu.
           </p>
         </details>
       </section>

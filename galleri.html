@@ -24,19 +24,32 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="./assets/site-BcvEPuai.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/site-DzpN8Mh1.css">
+    <script>
+      // Stängd banderoll döljs före första målningen (valet sparas av site.js).
+      try {
+        if (localStorage.getItem('staka-site-banner') === 'alpha-v1')
+          document.documentElement.classList.add('banner-closed');
+      } catch {}
+    </script>
+    <script type="module" crossorigin src="./assets/site-Vsg56a2j.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/site-C0VmnDnc.css">
   </head>
   <body class="draft-a gallery">
-    <p class="banner" role="status">
-      <span data-name>Skare</span> är under utveckling – nedladdningen öppnar snart.
-    </p>
+    <div class="banner" data-banner role="note" aria-label="Om versionen">
+      <p>
+        <strong><span data-name>Skare</span> är i tidig alpha</strong> och ändras snabbt. Källkoden
+        släpps under MIT när vi når version 1, så att kodbasen hunnit bli stabil.
+      </p>
+      <button type="button" class="banner-close" data-banner-close aria-label="Stäng meddelandet">
+        ×
+      </button>
+    </div>
     <header class="top">
       <a class="brand" href="index.html"
         ><img src="media/skare-sidhuvud.svg" alt="Skare" width="172" height="66"
       /></a>
       <nav aria-label="Sidor">
-        <a class="keep" href="index.html">Hem</a
+        <a class="keep" href="index.html">Hem</a><a class="keep" href="nyheter.html">Nyheter</a
         ><a class="keep" href="galleri.html" aria-current="page">Galleri</a
         ><a href="index.html#ladda-ned" class="pill">Ladda ned</a>
       </nav>
@@ -219,8 +232,7 @@
       </section>
     </main>
     <footer>
-      <span><span data-name>Skare</span> · gratis och öppen källkod</span
-      ><a href="#top">Till toppen</a>
+      <span><span data-name>Skare</span> · alltid gratis</span><a href="#top">Till toppen</a>
     </footer>
   </body>
 </html>

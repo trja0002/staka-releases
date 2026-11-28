@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="sv">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Nyheter – Skare</title>
+    <meta
+      name="description"
+      content="Vad som är nytt i varje version av Skare, och vad vi arbetar på i nästa sprint."
+    />
+    <link rel="icon" href="icons/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="icons/favicon-48.png" sizes="48x48" type="image/png" />
+    <link rel="icon" href="icons/favicon-32.png" sizes="32x32" type="image/png" />
+    <link rel="icon" href="icons/favicon-16.png" sizes="16x16" type="image/png" />
+    <link rel="apple-touch-icon" href="icons/apple-touch-icon.png" />
+
+    <link rel="canonical" href="https://getskare.stream/nyheter.html" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Skare" />
+    <meta property="og:locale" content="sv_SE" />
+    <meta property="og:url" content="https://getskare.stream/nyheter.html" />
+    <meta property="og:title" content="Nyheter – Skare" />
+    <meta property="og:image" content="https://getskare.stream/media/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script>
+      // Stängd banderoll döljs före första målningen (valet sparas av site.js).
+      try {
+        if (localStorage.getItem('staka-site-banner') === 'alpha-v1')
+          document.documentElement.classList.add('banner-closed');
+      } catch {}
+    </script>
+    <script type="module" crossorigin src="./assets/site-Vsg56a2j.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/site-C0VmnDnc.css">
+  </head>
+  <body class="draft-a news">
+    <div class="banner" data-banner role="note" aria-label="Om versionen">
+      <p>
+        <strong><span data-name>Skare</span> är i tidig alpha</strong> och ändras snabbt. Källkoden
+        släpps under MIT när vi når version 1, så att kodbasen hunnit bli stabil.
+      </p>
+      <button type="button" class="banner-close" data-banner-close aria-label="Stäng meddelandet">
+        ×
+      </button>
+    </div>
+    <header class="top">
+      <a class="brand" href="index.html"
+        ><img src="media/skare-sidhuvud.svg" alt="Skare" width="172" height="66"
+      /></a>
+      <nav aria-label="Sidor">
+        <a class="keep" href="index.html">Hem</a
+        ><a class="keep" href="nyheter.html" aria-current="page">Nyheter</a
+        ><a class="keep" href="galleri.html">Galleri</a
+        ><a href="index.html#ladda-ned" class="pill">Ladda ned</a>
+      </nav>
+    </header>
+    <main>
+      <section class="n-intro">
+        <p class="eyebrow">Nyheter</p>
+        <h1>Vad som är nytt, <em>och vad som kommer.</em></h1>
+        <p class="lead">
+          Vi släpper en ny version när en sprint är klar. Här står vad varje version gav dig, och
+          vad vi arbetar på just nu.
+        </p>
+        <ol class="n-track" aria-label="Versioner och sprintar">
+          <li class="done">
+            <a href="#v0-2-0"><b>0.2.0</b><small>25 nov</small></a>
+          </li>
+          <li class="done">
+            <a href="#v0-3-0"><b>0.3.0</b><small>26 nov</small></a>
+          </li>
+          <li class="done current">
+            <a href="#v0-4-0"><b>0.4.0</b><small>28 nov</small></a>
+          </li>
+          <li class="now">
+            <a href="#sprint-0-5"><b>0.5</b><small>pågår</small></a>
+          </li>
+          <li class="next">
+            <a href="#sprint-0-6"><b>0.6</b><small>planerad</small></a>
+          </li>
+        </ol>
+      </section>
+
+      <section id="versioner" class="n-block">
+        <p class="eyebrow">Del 1</p>
+        <h2>Nyheter per version</h2>
+
+        <article id="v0-4-0" class="n-release latest">
+          <header>
+            <h3><span data-name>Skare</span> 0.4.0</h3>
+            <time datetime="2026-11-28">28 november 2026</time>
+            <span class="n-tag">Senaste</span>
+          </header>
+          <p class="n-lead">Snabbare att använda, finare att titta på och mer att välja bland.</p>
+          <div class="n-groups">
+            <div>
+              <h4>Snabbare</h4>
+              <ul>
+                <li>Menyerna svarar direkt, och du byter bana utan att appen startar om.</li>
+                <li>
+                  Grafiknivån väljs automatiskt första gången, och upplösningen följer datorn så att
+                  bilden flyter.
+                </li>
+                <li>Nivån Medel ritar mindre per bild och passar en vanlig bärbar dator.</li>
+              </ul>
+            </div>
+            <div>
+              <h4>Pass och banor</h4>
+              <ul>
+                <li>
+                  Passbiblioteket sorteras efter längd, med taggar och filter. Markera ett pass och
+                  se profil, tid och förra gången innan du startar.
+                </li>
+                <li>Tre nya pass över en timme.</li>
+                <li>Tolv nya banor i Granskogen, och en banväljare med tid, lista och karta.</li>
+                <li>Åkturen fortsätter förbi målet. Du får din måltid och åker vidare.</li>
+                <li>Mjukare svängar i korsningarna när du väljer väg.</li>
+                <li>Skicka passets tid till SkiErgens skärm med en kryssruta.</li>
+              </ul>
+            </div>
+            <div>
+              <h4>På spåret</h4>
+              <ul>
+                <li>Nytt ljus: varm kvällssol, skarpare skuggor och mjuk skuggning nära åkaren.</li>
+                <li>Åkare, djur och händelser längs banan är olika varje gång du åker.</li>
+                <li>De andra åkarna håller ungefär din fart och kör inte i kapp med dig.</li>
+                <li>Stakningen i uppför har böjda knän och kortare tag, som på riktigt.</li>
+              </ul>
+            </div>
+            <div>
+              <h4>Efter passet</h4>
+              <ul>
+                <li>Avsluta, exportera och radera på ett ställe.</li>
+                <li>
+                  Ladda upp till Strava: FIT-filen sparas och uppladdningssidan öppnas, utan konto i
+                  appen.
+                </li>
+                <li>Historik och analys i en lugnare vy, med alla pass i en kompakt lista.</li>
+                <li>Bryggläget börjar räkna på första draget, inte när du trycker på knappen.</li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+        <details id="v0-3-0" class="n-release">
+          <summary>
+            <h3><span data-name>Skare</span> 0.3.0</h3>
+            <time datetime="2026-11-26">26 november 2026</time>
+            <span class="n-sum">Analysen i centrum</span>
+          </summary>
+          <ul class="n-list">
+            <li>
+              Översikten är den nya startytan: formen, FTP, senaste passet och veckan på en gång.
+            </li>
+            <li>
+              Passanalys med graf, intervaller och jämförelse med förra gången, även i fria åkturer.
+            </li>
+            <li>Insikter i klartext: personbästa, ändrad kritisk effekt och förslag på ny FTP.</li>
+            <li>Bilder från passet att dela, och bilder ur världen från start, krön och mål.</li>
+            <li>Vägval vid varvslut och förgreningar i Granskogen.</li>
+            <li>Intervall-ghosten: tävla mot samma intervall förra gången.</li>
+            <li>Flera användare, var och en med egen historik och egen FTP.</li>
+            <li>Säkerhetskopia till en mapp du väljer, och export som FIT.</li>
+            <li>Backarna syns och farten känns: kameran följer lutningen och snön yr i utför.</li>
+            <li>Butiker, skyltfönster och julmarknad på gatorna i Stockholm och Mora.</li>
+          </ul>
+        </details>
+
+        <details id="v0-2-0" class="n-release">
+          <summary>
+            <h3><span data-name>Skare</span> 0.2.0</h3>
+            <time datetime="2026-11-25">25 november 2026</time>
+            <span class="n-sum">Första versionen att ladda ned</span>
+          </summary>
+          <ul class="n-list">
+            <li>Nytt namn och ny ikon. Historiken och inställningarna följer med.</li>
+            <li>
+              Träna i annan app: SkiErgen blir en effektmätare över Bluetooth, och passet sparas
+              ändå hos dig.
+            </li>
+            <li>
+              Stockholm: Gamla stan-sprinten, 2,3 km i vinterkväll från gränderna ut på isen under
+              broarna.
+            </li>
+            <li>Mer liv runt spåret: släplift, pimplare, hundpulka, en älg, kråkor och publik.</li>
+            <li>Markera ögonblicket: tryck O för att spara platsen och en bild.</li>
+            <li>Finare byggnader, broar, djur och skidanläggning.</li>
+          </ul>
+        </details>
+      </section>
+
+      <section id="pa-gang" class="n-block">
+        <p class="eyebrow">Del 2</p>
+        <h2>På gång</h2>
+        <p class="lead">Det här arbetar vi på, sprint för sprint. Ordningen kan ändras.</p>
+        <div class="n-sprints">
+          <article id="sprint-0-5" class="n-sprint now">
+            <p class="n-status"><span class="dot" aria-hidden="true"></span>Pågår</p>
+            <h3>Sprint 0.5 · <em>Grafiken</em></h3>
+            <p>
+              Hela världen får en ny grafisk vinterstil: enkel och tydlig, med starkt ljus, täta
+              granskogar och knubbiga figurer.
+            </p>
+            <ul>
+              <li>
+                Förebilder som resten byggs efter: granen, stugan, liften, gärdsgården, vägvisaren,
+                åskådarna och renen.
+              </li>
+              <li>Husen i Gamla stan med djupa fasader och tända fönster.</li>
+              <li>Skogsgläntan: snön, drevet och spåret på nära håll.</li>
+              <li>Ljuset och skuggorna, så att snön och formerna träder fram.</li>
+              <li>Folk, djur och fordon i samma stil.</li>
+              <li>Lika snabbt som förut, trots mer detaljer.</li>
+            </ul>
+          </article>
+          <article id="sprint-0-6" class="n-sprint next">
+            <p class="n-status"><span class="dot" aria-hidden="true"></span>Planerad</p>
+            <h3>Sprint 0.6 · <em>Åkkänslan och passet</em></h3>
+            <p>Mer verklig skidåkning, och ett pass som känns rätt hela vägen.</p>
+            <ul>
+              <li>
+                Åktekniken: de andra åkarna stakar på flacken och går över till diagonal när det
+                lutar. Din åkare stakar även i branta backar, med kortare och snabbare tag.
+              </li>
+              <li>Vikt och längd i profilen påverkar farten.</li>
+              <li>Kritisk effekt räknas fram ur dina pass.</li>
+              <li>Passet fortsätter efter sista intervallen. Du åker vidare tills du slutar.</li>
+              <li>Bilderna till Strava får hemsidans adress i hörnet och följer med exporten.</li>
+              <li>
+                Stockholm kopplas till de andra världarna, och hela Stockholmsrundan blir lika
+                levande som gränden.
+              </li>
+              <li>Tydligare backar: en brant backe ska se brant ut.</li>
+            </ul>
+          </article>
+        </div>
+        <p class="aside n-note">
+          Vi lovar inga datum. Vill du ha den senaste versionen finns den alltid under
+          <a href="index.html#ladda-ned">Ladda ned</a>.
+        </p>
+      </section>
+    </main>
+    <footer>
+      <span
+        ><span data-name>Skare</span> · alltid gratis · Concept2, SkiErg och Strava tillhör sina
+        ägare</span
+      ><a href="index.html">Till startsidan</a>
+    </footer>
+  </body>
+</html>
