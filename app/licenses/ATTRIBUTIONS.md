@@ -25,10 +25,6 @@ Genereras av `pnpm assets:attributions` från `assets/manifest.json`. Redigera i
 | rock-d-lod1 | Skare (genererad med Blender 5.3) | Proprietary-Own | Procedurell: tools/blender/rock.py | Krävs inte |
 | skier-body | MakeHuman/MPFB (CC0) bearbetad av Skare | CC0-1.0 | Procedurell: tools/blender/skier_body.py | Krävs inte |
 | skier-body-lod1 | MakeHuman/MPFB (CC0) bearbetad av Skare | CC0-1.0 | Procedurell: tools/blender/skier_body.py | Krävs inte |
-| akare-tecknad | Skare-projektet, genererad med Meshy (meshy.ai) | CC-BY-4.0 | AI-utkast (Meshy): tools/blender/ai_akare.py | Skare-projektet, genererad med Meshy (meshy.ai) |
-| askadare-meshy | Skare-projektet, genererad med Meshy (meshy.ai) | CC-BY-4.0 | AI-utkast (Meshy): tools/blender/askadare_meshy.py | Skare-projektet, genererad med Meshy (meshy.ai) |
-| askadare-meshy-512 | Skare-projektet, genererad med Meshy (meshy.ai) | CC-BY-4.0 | AI-utkast (Meshy): tools/blender/askadare_meshy.py | Skare-projektet, genererad med Meshy (meshy.ai) |
-| askadare-meshy-lod1 | Skare-projektet, genererad med Meshy (meshy.ai) | CC-BY-4.0 | AI-utkast (Meshy): tools/blender/askadare_meshy.py | Skare-projektet, genererad med Meshy (meshy.ai) |
 | skier-body-lod2 | MakeHuman/MPFB (CC0) bearbetad av Skare | CC0-1.0 | Procedurell: tools/blender/skier_body.py | Krävs inte |
 | skier-doublepole | Skare (kropp: MakeHuman/MPFB, CC0) | CC0-1.0 | Procedurell: scripts/export-skier.ts | Krävs inte |
 | birch-a | Skare (genererad med Blender 5.3) | Proprietary-Own | Procedurell: tools/blender/shrub.py | Krävs inte |
@@ -126,6 +122,8 @@ Genereras av `pnpm assets:attributions` från `assets/manifest.json`. Redigera i
 | fieldbirch-a | Skare (genererad med Blender 5.3) | Proprietary-Own | Procedurell: tools/blender/shrub.py | Krävs inte |
 | fieldbirch-a-lod1 | Skare (genererad med Blender 5.3) | Proprietary-Own | Procedurell: tools/blender/shrub.py | Krävs inte |
 | route-cards | Skare (renderad i appen) | Proprietary-Own | Procedurell: src/testing/scenarios/routeCards.ts | Krävs inte |
+| varldskarta-oversikt | Skare (bakad ur världarnas data) | Proprietary-Own | Procedurell: src/world/worldOverviewBake.ts | Krävs inte |
+| delvarld-cards | Skare (renderad i appen) | Proprietary-Own | Procedurell: src/testing/scenarios/worlds.ts, src/testing/scenarios/trollhattan.ts | Krävs inte |
 | menu-backdrops | Skare (renderad i appen) | Proprietary-Own | Procedurell: scripts/capture-backdrops.ts | Krävs inte |
 | skare-ordbild | Skare | Proprietary-Own | Egen: logotypsessionen (ordbilden Skare, fas namnbyte) | Krävs inte |
 | townhouse-red-1 | Skare (genererad med Blender 5.3) | Proprietary-Own | Procedurell: tools/blender/village.py | Krävs inte |
@@ -148,12 +146,6 @@ Genereras av `pnpm assets:attributions` från `assets/manifest.json`. Redigera i
 | church-a-lod1 | Skare (genererad med Blender 5.3) | Proprietary-Own | Procedurell: tools/blender/village.py | Krävs inte |
 | townhall-a | Skare (genererad med Blender 5.3) | Proprietary-Own | Procedurell: tools/blender/village.py | Krävs inte |
 | townhall-a-lod1 | Skare (genererad med Blender 5.3) | Proprietary-Own | Procedurell: tools/blender/village.py | Krävs inte |
-| dalahorse-b | Skare-projektet (produktägaren), genererad med Meshy; matt material, LOD och skalning med Blender 5.3 | CC-BY-4.0 | AI-utkast (Meshy): tools/blender/import_textured.py | Skare-projektet, genererad med Meshy (meshy.ai) |
-| dalahorse-b-lod1 | Skare-projektet (produktägaren), genererad med Meshy; matt material, LOD och skalning med Blender 5.3 | CC-BY-4.0 | AI-utkast (Meshy): tools/blender/import_textured.py | Skare-projektet, genererad med Meshy (meshy.ai) |
-| dalahorse-b-lod2 | Skare-projektet (produktägaren), genererad med Meshy; matt material, LOD och skalning med Blender 5.3 | CC-BY-4.0 | AI-utkast (Meshy): tools/blender/import_textured.py | Skare-projektet, genererad med Meshy (meshy.ai) |
-| koda-staty | Skare-projektet (produktägaren), genererad med Meshy; matt material, LOD och skalning med Blender 5.3 | CC-BY-4.0 | AI-utkast (Meshy): tools/blender/import_textured.py | Skare-projektet, genererad med Meshy (meshy.ai) |
-| koda-staty-lod1 | Skare-projektet (produktägaren), genererad med Meshy; matt material, LOD och skalning med Blender 5.3 | CC-BY-4.0 | AI-utkast (Meshy): tools/blender/import_textured.py | Skare-projektet, genererad med Meshy (meshy.ai) |
-| koda-staty-lod2 | Skare-projektet (produktägaren), genererad med Meshy; matt material, LOD och skalning med Blender 5.3 | CC-BY-4.0 | AI-utkast (Meshy): tools/blender/import_textured.py | Skare-projektet, genererad med Meshy (meshy.ai) |
 | groomer-a | Skare (genererad med Blender 5.3) | Proprietary-Own | Procedurell: tools/blender/groomer.py | Krävs inte |
 | groomer-a-lod1 | Skare (genererad med Blender 5.3) | Proprietary-Own | Procedurell: tools/blender/groomer.py | Krävs inte |
 | gamlastan-1 | Skare (genererad med Blender 5.3) | Proprietary-Own | Procedurell: tools/blender/gamlastan_hus.py | Krävs inte |
@@ -539,6 +531,20 @@ Genereras av `pnpm assets:attributions` från `assets/manifest.json`. Redigera i
 | stadion-vallabod-lod1 | Skare (genererad med Blender 5.3) | Proprietary-Own | Procedurell: tools/blender/vallabod.py | Krävs inte |
 | bjorndalen-grindportal | Skare (genererad med Blender 5.3) | Proprietary-Own | Procedurell: tools/blender/trollhattan_grind.py | Krävs inte |
 | bjorndalen-grindportal-lod1 | Skare (genererad med Blender 5.3) | Proprietary-Own | Procedurell: tools/blender/trollhattan_grind.py | Krävs inte |
+| ledbro-a | Skare (genererad med Blender 5.3) | Proprietary-Own | Procedurell: tools/blender/ledbro.py | Krävs inte |
+| ledbro-a-lod1 | Skare (genererad med Blender 5.3) | Proprietary-Own | Procedurell: tools/blender/ledbro.py | Krävs inte |
+| iskant-a | Skare (genererad med Blender 5.3) | Proprietary-Own | Procedurell: tools/blender/is_ravin.py | Krävs inte |
+| iskant-a-lod1 | Skare (genererad med Blender 5.3) | Proprietary-Own | Procedurell: tools/blender/is_ravin.py | Krävs inte |
+| iskant-b | Skare (genererad med Blender 5.3) | Proprietary-Own | Procedurell: tools/blender/is_ravin.py | Krävs inte |
+| iskant-b-lod1 | Skare (genererad med Blender 5.3) | Proprietary-Own | Procedurell: tools/blender/is_ravin.py | Krävs inte |
+| iskant-c | Skare (genererad med Blender 5.3) | Proprietary-Own | Procedurell: tools/blender/is_ravin.py | Krävs inte |
+| iskant-c-lod1 | Skare (genererad med Blender 5.3) | Proprietary-Own | Procedurell: tools/blender/is_ravin.py | Krävs inte |
+| istappar-a | Skare (genererad med Blender 5.3) | Proprietary-Own | Procedurell: tools/blender/is_ravin.py | Krävs inte |
+| istappar-a-lod1 | Skare (genererad med Blender 5.3) | Proprietary-Own | Procedurell: tools/blender/is_ravin.py | Krävs inte |
+| istappar-b | Skare (genererad med Blender 5.3) | Proprietary-Own | Procedurell: tools/blender/is_ravin.py | Krävs inte |
+| istappar-b-lod1 | Skare (genererad med Blender 5.3) | Proprietary-Own | Procedurell: tools/blender/is_ravin.py | Krävs inte |
+| istappar-c | Skare (genererad med Blender 5.3) | Proprietary-Own | Procedurell: tools/blender/is_ravin.py | Krävs inte |
+| istappar-c-lod1 | Skare (genererad med Blender 5.3) | Proprietary-Own | Procedurell: tools/blender/is_ravin.py | Krävs inte |
 | stadion-portal-sektion | Skare (genererad med Blender 5.3) | Proprietary-Own | Procedurell: tools/blender/portal.py | Krävs inte |
 | stadion-portal-sektion-lod1 | Skare (genererad med Blender 5.3) | Proprietary-Own | Procedurell: tools/blender/portal.py | Krävs inte |
 | stadion-portal-sektion-b | Skare (genererad med Blender 5.3) | Proprietary-Own | Procedurell: tools/blender/portal.py | Krävs inte |
@@ -605,6 +611,14 @@ Genereras av `pnpm assets:attributions` från `assets/manifest.json`. Redigera i
 | hopptorn-a | Skare (genererad med Blender 5.3) | Proprietary-Own | Procedurell: tools/blender/hopptorn.py | Krävs inte |
 | hopptorn-a-lod1 | Skare (genererad med Blender 5.3) | Proprietary-Own | Procedurell: tools/blender/hopptorn.py | Krävs inte |
 | hopptorn-a-lod2 | Skare (genererad med Blender 5.3) | Proprietary-Own | Procedurell: tools/blender/hopptorn.py | Krävs inte |
+| jattedosen-a | Skare-projektet (produktägaren), genererad med Meshy; matt material, LOD och skalning med Blender 5.3 | CC-BY-4.0 | AI-utkast (Meshy): tools/blender/import_textured.py | Skare-projektet, genererad med Meshy (meshy.ai) |
+| jattedosen-a-lod1 | Skare-projektet (produktägaren), genererad med Meshy; matt material, LOD och skalning med Blender 5.3 | CC-BY-4.0 | AI-utkast (Meshy): tools/blender/import_textured.py | Skare-projektet, genererad med Meshy (meshy.ai) |
+| jattedosen-a-lod2 | Skare-projektet (produktägaren), genererad med Meshy; matt material, LOD och skalning med Blender 5.3 | CC-BY-4.0 | AI-utkast (Meshy): tools/blender/import_textured.py | Skare-projektet, genererad med Meshy (meshy.ai) |
+| bjornen-a | Skare-projektet (produktägaren), genererad med Meshy; matt material, LOD och skalning med Blender 5.3 | CC-BY-4.0 | AI-utkast (Meshy): tools/blender/import_textured.py | Skare-projektet, genererad med Meshy (meshy.ai) |
+| bjornen-a-lod1 | Skare-projektet (produktägaren), genererad med Meshy; matt material, LOD och skalning med Blender 5.3 | CC-BY-4.0 | AI-utkast (Meshy): tools/blender/import_textured.py | Skare-projektet, genererad med Meshy (meshy.ai) |
+| bjornen-a-lod2 | Skare-projektet (produktägaren), genererad med Meshy; matt material, LOD och skalning med Blender 5.3 | CC-BY-4.0 | AI-utkast (Meshy): tools/blender/import_textured.py | Skare-projektet, genererad med Meshy (meshy.ai) |
+| bjornen-skiss | Skare (genererad med Blender 5.3) | Proprietary-Own | Procedurell: tools/blender/bjornen_skiss.py | Krävs inte |
+| jattedosen-skiss | Skare (genererad med Blender 5.3) | Proprietary-Own | Procedurell: tools/blender/jattedosen_skiss.py | Krävs inte |
 | trim-trollskog | Skare (genererad med pnpm assets:trim) | Proprietary-Own | Procedurell: scripts/assets/trim.ts | Krävs inte |
 | rundklippa-a | Skare (genererad med Blender 5.3) | Proprietary-Own | Procedurell: tools/blender/trollskogen_granit.py | Krävs inte |
 | rundklippa-a-lod1 | Skare (genererad med Blender 5.3) | Proprietary-Own | Procedurell: tools/blender/trollskogen_granit.py | Krävs inte |
@@ -618,15 +632,76 @@ Genereras av `pnpm assets:attributions` från `assets/manifest.json`. Redigera i
 | tall-port-a | Skare (genererad med Blender 5.3) | Proprietary-Own | Procedurell: tools/blender/trollskogen_tall.py | Krävs inte |
 | tall-port-a-lod1 | Skare (genererad med Blender 5.3) | Proprietary-Own | Procedurell: tools/blender/trollskogen_tall.py | Krävs inte |
 | tall-port-a-lod2 | Skare (genererad med Blender 5.3) | Proprietary-Own | Procedurell: tools/blender/trollskogen_tall.py | Krävs inte |
+| ai-rotbogran-a | Skare (grundform: AI-utkast från Meshy i lågpoly; klassad, materialsatt och bakad med Blender 5.3) | CC-BY-4.0 | AI-utkast (Meshy): tools/blender/import_landmark.py | Skare-projektet, genererad med Meshy (meshy.ai) |
+| ai-rotbogran-a-lod1 | Skare (grundform: AI-utkast från Meshy i lågpoly; klassad, materialsatt och bakad med Blender 5.3) | CC-BY-4.0 | AI-utkast (Meshy): tools/blender/import_landmark.py | Skare-projektet, genererad med Meshy (meshy.ai) |
+| ai-rotbogran-a-lod2 | Skare (grundform: AI-utkast från Meshy i lågpoly; klassad, materialsatt och bakad med Blender 5.3) | CC-BY-4.0 | AI-utkast (Meshy): tools/blender/import_landmark.py | Skare-projektet, genererad med Meshy (meshy.ai) |
+| trollvalvet-a | Skare (grundform: AI-utkast från Meshy i lågpoly; klassad, materialsatt och bakad med Blender 5.3) | CC-BY-4.0 | AI-utkast (Meshy): tools/blender/import_landmark.py | Skare-projektet, genererad med Meshy (meshy.ai) |
+| trollvalvet-a-lod1 | Skare (grundform: AI-utkast från Meshy i lågpoly; klassad, materialsatt och bakad med Blender 5.3) | CC-BY-4.0 | AI-utkast (Meshy): tools/blender/import_landmark.py | Skare-projektet, genererad med Meshy (meshy.ai) |
+| trollvalvet-a-lod2 | Skare (grundform: AI-utkast från Meshy i lågpoly; klassad, materialsatt och bakad med Blender 5.3) | CC-BY-4.0 | AI-utkast (Meshy): tools/blender/import_landmark.py | Skare-projektet, genererad med Meshy (meshy.ai) |
 | port-stockholm | Skare (genererad med Blender 5.3) | Proprietary-Own | Procedurell: tools/blender/stockholm_perrong.py | Krävs inte |
 | port-stockholm-lod1 | Skare (genererad med Blender 5.3) | Proprietary-Own | Procedurell: tools/blender/stockholm_perrong.py | Krävs inte |
 | port-stockholm-lod2 | Skare (genererad med Blender 5.3) | Proprietary-Own | Procedurell: tools/blender/stockholm_perrong.py | Krävs inte |
 | port-stockholm-18 | Skare (genererad med Blender 5.3) | Proprietary-Own | Procedurell: tools/blender/stockholm_perrong.py | Krävs inte |
 | port-stockholm-18-lod1 | Skare (genererad med Blender 5.3) | Proprietary-Own | Procedurell: tools/blender/stockholm_perrong.py | Krävs inte |
 | port-stockholm-18-lod2 | Skare (genererad med Blender 5.3) | Proprietary-Own | Procedurell: tools/blender/stockholm_perrong.py | Krävs inte |
+| ek-troll-a | Skare-projektet (produktägaren), genererad med Meshy; matt material, LOD och skalning med Blender 5.3 | CC-BY-4.0 | AI-utkast (Meshy): tools/blender/import_textured.py | Skare-projektet, genererad med Meshy (meshy.ai) |
+| ek-troll-a-lod1 | Skare-projektet (produktägaren), genererad med Meshy; matt material, LOD och skalning med Blender 5.3 | CC-BY-4.0 | AI-utkast (Meshy): tools/blender/import_textured.py | Skare-projektet, genererad med Meshy (meshy.ai) |
+| ek-troll-a-lod2 | Skare-projektet (produktägaren), genererad med Meshy; matt material, LOD och skalning med Blender 5.3 | CC-BY-4.0 | AI-utkast (Meshy): tools/blender/import_textured.py | Skare-projektet, genererad med Meshy (meshy.ai) |
+| tall-troll-a | Skare-projektet (produktägaren), genererad med Meshy; matt material, LOD och skalning med Blender 5.3 | CC-BY-4.0 | AI-utkast (Meshy): tools/blender/import_textured.py | Skare-projektet, genererad med Meshy (meshy.ai) |
+| tall-troll-a-lod1 | Skare-projektet (produktägaren), genererad med Meshy; matt material, LOD och skalning med Blender 5.3 | CC-BY-4.0 | AI-utkast (Meshy): tools/blender/import_textured.py | Skare-projektet, genererad med Meshy (meshy.ai) |
+| tall-troll-a-lod2 | Skare-projektet (produktägaren), genererad med Meshy; matt material, LOD och skalning med Blender 5.3 | CC-BY-4.0 | AI-utkast (Meshy): tools/blender/import_textured.py | Skare-projektet, genererad med Meshy (meshy.ai) |
+| bjork-troll-a | Skare-projektet (produktägaren), genererad med Meshy; matt material, LOD och skalning med Blender 5.3 | CC-BY-4.0 | AI-utkast (Meshy): tools/blender/import_textured.py | Skare-projektet, genererad med Meshy (meshy.ai) |
+| bjork-troll-a-lod1 | Skare-projektet (produktägaren), genererad med Meshy; matt material, LOD och skalning med Blender 5.3 | CC-BY-4.0 | AI-utkast (Meshy): tools/blender/import_textured.py | Skare-projektet, genererad med Meshy (meshy.ai) |
+| bjork-troll-a-lod2 | Skare-projektet (produktägaren), genererad med Meshy; matt material, LOD och skalning med Blender 5.3 | CC-BY-4.0 | AI-utkast (Meshy): tools/blender/import_textured.py | Skare-projektet, genererad med Meshy (meshy.ai) |
+| buske-troll-a | Skare-projektet (produktägaren), genererad med Meshy; matt material, LOD och skalning med Blender 5.3 | CC-BY-4.0 | AI-utkast (Meshy): tools/blender/import_textured.py | Skare-projektet, genererad med Meshy (meshy.ai) |
+| buske-troll-a-lod1 | Skare-projektet (produktägaren), genererad med Meshy; matt material, LOD och skalning med Blender 5.3 | CC-BY-4.0 | AI-utkast (Meshy): tools/blender/import_textured.py | Skare-projektet, genererad med Meshy (meshy.ai) |
+| buske-troll-a-lod2 | Skare-projektet (produktägaren), genererad med Meshy; matt material, LOD och skalning med Blender 5.3 | CC-BY-4.0 | AI-utkast (Meshy): tools/blender/import_textured.py | Skare-projektet, genererad med Meshy (meshy.ai) |
+| flugsvamp-a | Skare-projektet (produktägaren), genererad med Meshy; matt material, LOD och skalning med Blender 5.3 | CC-BY-4.0 | AI-utkast (Meshy): tools/blender/import_textured.py | Skare-projektet, genererad med Meshy (meshy.ai) |
+| flugsvamp-a-lod1 | Skare-projektet (produktägaren), genererad med Meshy; matt material, LOD och skalning med Blender 5.3 | CC-BY-4.0 | AI-utkast (Meshy): tools/blender/import_textured.py | Skare-projektet, genererad med Meshy (meshy.ai) |
+| flugsvamp-a-lod2 | Skare-projektet (produktägaren), genererad med Meshy; matt material, LOD och skalning med Blender 5.3 | CC-BY-4.0 | AI-utkast (Meshy): tools/blender/import_textured.py | Skare-projektet, genererad med Meshy (meshy.ai) |
+| buske-troll-b | Skare-projektet (produktägaren), genererad med Meshy; matt material, LOD och skalning med Blender 5.3 | CC-BY-4.0 | AI-utkast (Meshy): tools/blender/import_textured.py | Skare-projektet, genererad med Meshy (meshy.ai) |
+| buske-troll-b-lod1 | Skare-projektet (produktägaren), genererad med Meshy; matt material, LOD och skalning med Blender 5.3 | CC-BY-4.0 | AI-utkast (Meshy): tools/blender/import_textured.py | Skare-projektet, genererad med Meshy (meshy.ai) |
+| buske-troll-b-lod2 | Skare-projektet (produktägaren), genererad med Meshy; matt material, LOD och skalning med Blender 5.3 | CC-BY-4.0 | AI-utkast (Meshy): tools/blender/import_textured.py | Skare-projektet, genererad med Meshy (meshy.ai) |
+| sten-mossa-a | Skare-projektet (produktägaren), genererad med Meshy; matt material, LOD och skalning med Blender 5.3 | CC-BY-4.0 | AI-utkast (Meshy): tools/blender/import_textured.py | Skare-projektet, genererad med Meshy (meshy.ai) |
+| sten-mossa-a-lod1 | Skare-projektet (produktägaren), genererad med Meshy; matt material, LOD och skalning med Blender 5.3 | CC-BY-4.0 | AI-utkast (Meshy): tools/blender/import_textured.py | Skare-projektet, genererad med Meshy (meshy.ai) |
+| sten-mossa-a-lod2 | Skare-projektet (produktägaren), genererad med Meshy; matt material, LOD och skalning med Blender 5.3 | CC-BY-4.0 | AI-utkast (Meshy): tools/blender/import_textured.py | Skare-projektet, genererad med Meshy (meshy.ai) |
+| svamphus-a | Skare-projektet (produktägaren), genererad med Meshy; matt material, LOD och skalning med Blender 5.3 | CC-BY-4.0 | AI-utkast (Meshy): tools/blender/import_textured.py | Skare-projektet, genererad med Meshy (meshy.ai) |
+| svamphus-a-lod1 | Skare-projektet (produktägaren), genererad med Meshy; matt material, LOD och skalning med Blender 5.3 | CC-BY-4.0 | AI-utkast (Meshy): tools/blender/import_textured.py | Skare-projektet, genererad med Meshy (meshy.ai) |
+| svamphus-a-lod2 | Skare-projektet (produktägaren), genererad med Meshy; matt material, LOD och skalning med Blender 5.3 | CC-BY-4.0 | AI-utkast (Meshy): tools/blender/import_textured.py | Skare-projektet, genererad med Meshy (meshy.ai) |
+| kvarnstuga-a | Skare-projektet (produktägaren), genererad med Meshy; matt material, LOD och skalning med Blender 5.3 | CC-BY-4.0 | AI-utkast (Meshy): tools/blender/import_textured.py | Skare-projektet, genererad med Meshy (meshy.ai) |
+| kvarnstuga-a-lod1 | Skare-projektet (produktägaren), genererad med Meshy; matt material, LOD och skalning med Blender 5.3, nivån sluten och bakad ur LOD0 | CC-BY-4.0 | AI-utkast (Meshy): tools/blender/lod_bake.py | Skare-projektet, genererad med Meshy (meshy.ai) |
+| kvarnstuga-a-lod2 | Skare-projektet (produktägaren), genererad med Meshy; matt material, LOD och skalning med Blender 5.3, nivån sluten och bakad ur LOD0 | CC-BY-4.0 | AI-utkast (Meshy): tools/blender/lod_bake.py | Skare-projektet, genererad med Meshy (meshy.ai) |
+| trollbyn-a | Skare-projektet (produktägaren), genererad med Meshy; matt material, LOD och skalning med Blender 5.3 | CC-BY-4.0 | AI-utkast (Meshy): tools/blender/import_textured.py | Skare-projektet, genererad med Meshy (meshy.ai) |
+| trollbyn-a-lod1 | Skare-projektet (produktägaren), genererad med Meshy; matt material, LOD och skalning med Blender 5.3, nivån sluten och bakad ur LOD0 | CC-BY-4.0 | AI-utkast (Meshy): tools/blender/lod_bake.py | Skare-projektet, genererad med Meshy (meshy.ai) |
+| trollbyn-a-lod2 | Skare-projektet (produktägaren), genererad med Meshy; matt material, LOD och skalning med Blender 5.3, nivån sluten och bakad ur LOD0 | CC-BY-4.0 | AI-utkast (Meshy): tools/blender/lod_bake.py | Skare-projektet, genererad med Meshy (meshy.ai) |
+| troll-sovande-a | Skare-projektet (produktägaren), genererad med Meshy; matt material, LOD och skalning med Blender 5.3 | CC-BY-4.0 | AI-utkast (Meshy): tools/blender/import_textured.py | Skare-projektet, genererad med Meshy (meshy.ai) |
+| troll-sovande-a-lod1 | Skare-projektet (produktägaren), genererad med Meshy; matt material, LOD och skalning med Blender 5.3 | CC-BY-4.0 | AI-utkast (Meshy): tools/blender/import_textured.py | Skare-projektet, genererad med Meshy (meshy.ai) |
+| troll-sovande-a-lod2 | Skare-projektet (produktägaren), genererad med Meshy; matt material, LOD och skalning med Blender 5.3 | CC-BY-4.0 | AI-utkast (Meshy): tools/blender/import_textured.py | Skare-projektet, genererad med Meshy (meshy.ai) |
+| rotvalta-a | Skare (genererad med Blender 5.3) | Proprietary-Own | Procedurell: tools/blender/trollskogen_utfyllnad.py | Krävs inte |
+| rotvalta-a-lod1 | Skare (genererad med Blender 5.3) | Proprietary-Own | Procedurell: tools/blender/trollskogen_utfyllnad.py | Krävs inte |
+| rotvalta-a-lod2 | Skare (genererad med Blender 5.3) | Proprietary-Own | Procedurell: tools/blender/trollskogen_utfyllnad.py | Krävs inte |
+| barris-a | Skare (genererad med Blender 5.3) | Proprietary-Own | Procedurell: tools/blender/trollskogen_utfyllnad.py | Krävs inte |
+| barris-a-lod1 | Skare (genererad med Blender 5.3) | Proprietary-Own | Procedurell: tools/blender/trollskogen_utfyllnad.py | Krävs inte |
+| snoros-a | Skare (genererad med Blender 5.3) | Proprietary-Own | Procedurell: tools/blender/trollskogen_utfyllnad.py | Krävs inte |
+| snoros-a-lod1 | Skare (genererad med Blender 5.3) | Proprietary-Own | Procedurell: tools/blender/trollskogen_utfyllnad.py | Krävs inte |
+| buskage-lagt-a | Skare (genererad med Blender 5.3) | Proprietary-Own | Procedurell: tools/blender/trollskogen_utfyllnad.py | Krävs inte |
+| buskage-lagt-a-lod1 | Skare (genererad med Blender 5.3) | Proprietary-Own | Procedurell: tools/blender/trollskogen_utfyllnad.py | Krävs inte |
+| askadare-meshy | Skare-projektet, genererad med Meshy (meshy.ai) | CC-BY-4.0 | AI-utkast (Meshy): tools/blender/askadare_meshy.py | Skare-projektet, genererad med Meshy (meshy.ai) |
+| askadare-meshy-lod1 | Skare-projektet, genererad med Meshy (meshy.ai) | CC-BY-4.0 | AI-utkast (Meshy): tools/blender/askadare_meshy.py | Skare-projektet, genererad med Meshy (meshy.ai) |
+| askadare-meshy-512 | Skare-projektet, genererad med Meshy (meshy.ai) | CC-BY-4.0 | AI-utkast (Meshy): tools/blender/askadare_meshy.py | Skare-projektet, genererad med Meshy (meshy.ai) |
+| akare-tecknad | Skare-projektet, genererad med Meshy (meshy.ai) | CC-BY-4.0 | AI-utkast (Meshy): tools/blender/ai_akare.py | Skare-projektet, genererad med Meshy (meshy.ai) |
+| dalahorse-b | Skare-projektet (produktägaren), genererad med Meshy; matt material, LOD och skalning med Blender 5.3 | CC-BY-4.0 | AI-utkast (Meshy): tools/blender/import_textured.py | Skare-projektet, genererad med Meshy (meshy.ai) |
+| dalahorse-b-lod1 | Skare-projektet (produktägaren), genererad med Meshy; matt material, LOD och skalning med Blender 5.3 | CC-BY-4.0 | AI-utkast (Meshy): tools/blender/import_textured.py | Skare-projektet, genererad med Meshy (meshy.ai) |
+| dalahorse-b-lod2 | Skare-projektet (produktägaren), genererad med Meshy; matt material, LOD och skalning med Blender 5.3 | CC-BY-4.0 | AI-utkast (Meshy): tools/blender/import_textured.py | Skare-projektet, genererad med Meshy (meshy.ai) |
+| koda-staty | Skare-projektet (produktägaren), genererad med Meshy; matt material, LOD och skalning med Blender 5.3 | CC-BY-4.0 | AI-utkast (Meshy): tools/blender/import_textured.py | Skare-projektet, genererad med Meshy (meshy.ai) |
+| koda-staty-lod1 | Skare-projektet (produktägaren), genererad med Meshy; matt material, LOD och skalning med Blender 5.3 | CC-BY-4.0 | AI-utkast (Meshy): tools/blender/import_textured.py | Skare-projektet, genererad med Meshy (meshy.ai) |
+| koda-staty-lod2 | Skare-projektet (produktägaren), genererad med Meshy; matt material, LOD och skalning med Blender 5.3 | CC-BY-4.0 | AI-utkast (Meshy): tools/blender/import_textured.py | Skare-projektet, genererad med Meshy (meshy.ai) |
 | bjorksly-a | Skare (genererad med Blender 5.3) | Proprietary-Own | Procedurell: tools/blender/utfyllnad.py | Krävs inte |
 | bjorksly-a-lod1 | Skare (genererad med Blender 5.3) | Proprietary-Own | Procedurell: tools/blender/utfyllnad.py | Krävs inte |
 | bjorksly-a-lod2 | Skare (genererad med Blender 5.3) | Proprietary-Own | Procedurell: tools/blender/utfyllnad.py | Krävs inte |
+| bjorksly-troll-a | Skare (genererad med Blender 5.3) | Proprietary-Own | Procedurell: tools/blender/utfyllnad.py | Krävs inte |
+| bjorksly-troll-a-lod1 | Skare (genererad med Blender 5.3) | Proprietary-Own | Procedurell: tools/blender/utfyllnad.py | Krävs inte |
+| bjorksly-troll-a-lod2 | Skare (genererad med Blender 5.3) | Proprietary-Own | Procedurell: tools/blender/utfyllnad.py | Krävs inte |
 | trabank-a | Skare (genererad med Blender 5.3) | Proprietary-Own | Procedurell: tools/blender/utfyllnad.py | Krävs inte |
 | trabank-a-lod1 | Skare (genererad med Blender 5.3) | Proprietary-Own | Procedurell: tools/blender/utfyllnad.py | Krävs inte |
 | trabank-a-lod2 | Skare (genererad med Blender 5.3) | Proprietary-Own | Procedurell: tools/blender/utfyllnad.py | Krävs inte |
@@ -699,3 +774,44 @@ Genereras av `pnpm assets:attributions` från `assets/manifest.json`. Redigera i
 | stuga-meshy-a | Skare-projektet (produktägaren), genererad med Meshy; matt material, LOD och skalning med Blender 5.3 | CC-BY-4.0 | AI-utkast (Meshy): tools/blender/import_textured.py | Skare-projektet, genererad med Meshy (meshy.ai) |
 | stuga-meshy-a-lod1 | Skare-projektet (produktägaren), genererad med Meshy; matt material, LOD och skalning med Blender 5.3 | CC-BY-4.0 | AI-utkast (Meshy): tools/blender/import_textured.py | Skare-projektet, genererad med Meshy (meshy.ai) |
 | stuga-meshy-a-lod2 | Skare-projektet (produktägaren), genererad med Meshy; matt material, LOD och skalning med Blender 5.3 | CC-BY-4.0 | AI-utkast (Meshy): tools/blender/import_textured.py | Skare-projektet, genererad med Meshy (meshy.ai) |
+| akare-vinter-kille | Quaternius (CC0) bearbetad av Skare | CC0-1.0 | Procedurell: tools/blender/akare_plagg.py | Krävs inte |
+| akare-vinter-kille-lod1 | Quaternius (CC0) bearbetad av Skare | CC0-1.0 | Procedurell: tools/blender/akare_plagg.py | Krävs inte |
+| akare-vinter-kille-lod2 | Quaternius (CC0) bearbetad av Skare | CC0-1.0 | Procedurell: tools/blender/akare_plagg.py | Krävs inte |
+| akare-vinter-tjej | Quaternius (CC0) bearbetad av Skare | CC0-1.0 | Procedurell: tools/blender/akare_plagg.py | Krävs inte |
+| akare-vinter-tjej-lod1 | Quaternius (CC0) bearbetad av Skare | CC0-1.0 | Procedurell: tools/blender/akare_plagg.py | Krävs inte |
+| akare-vinter-tjej-lod2 | Quaternius (CC0) bearbetad av Skare | CC0-1.0 | Procedurell: tools/blender/akare_plagg.py | Krävs inte |
+| akare-garderob-kille | Quaternius (CC0) bearbetad av Skare | CC0-1.0 | Procedurell: tools/blender/akare_garderob.py | Krävs inte |
+| akare-garderob-kille-lod1 | Quaternius (CC0) bearbetad av Skare | CC0-1.0 | Procedurell: tools/blender/akare_garderob.py | Krävs inte |
+| akare-garderob-kille-lod2 | Quaternius (CC0) bearbetad av Skare | CC0-1.0 | Procedurell: tools/blender/akare_garderob.py | Krävs inte |
+| akare-garderob-tjej | Quaternius (CC0) bearbetad av Skare | CC0-1.0 | Procedurell: tools/blender/akare_garderob.py | Krävs inte |
+| akare-garderob-tjej-lod1 | Quaternius (CC0) bearbetad av Skare | CC0-1.0 | Procedurell: tools/blender/akare_garderob.py | Krävs inte |
+| akare-garderob-tjej-lod2 | Quaternius (CC0) bearbetad av Skare | CC0-1.0 | Procedurell: tools/blender/akare_garderob.py | Krävs inte |
+| timmertrave-a | Skare (genererad med Blender 5.3) | Proprietary-Own | Procedurell: tools/blender/granskogen_foremal.py | Krävs inte |
+| timmertrave-a-lod1 | Skare (genererad med Blender 5.3) | Proprietary-Own | Procedurell: tools/blender/granskogen_foremal.py | Krävs inte |
+| timmertrave-a-lod2 | Skare (genererad med Blender 5.3) | Proprietary-Own | Procedurell: tools/blender/granskogen_foremal.py | Krävs inte |
+| vindfalle-a | Skare (genererad med Blender 5.3) | Proprietary-Own | Procedurell: tools/blender/granskogen_foremal.py | Krävs inte |
+| vindfalle-a-lod1 | Skare (genererad med Blender 5.3) | Proprietary-Own | Procedurell: tools/blender/granskogen_foremal.py | Krävs inte |
+| vindfalle-a-lod2 | Skare (genererad med Blender 5.3) | Proprietary-Own | Procedurell: tools/blender/granskogen_foremal.py | Krävs inte |
+| jakttorn-a | Skare (genererad med Blender 5.3) | Proprietary-Own | Procedurell: tools/blender/granskogen_foremal.py | Krävs inte |
+| jakttorn-a-lod1 | Skare (genererad med Blender 5.3) | Proprietary-Own | Procedurell: tools/blender/granskogen_foremal.py | Krävs inte |
+| jakttorn-a-lod2 | Skare (genererad med Blender 5.3) | Proprietary-Own | Procedurell: tools/blender/granskogen_foremal.py | Krävs inte |
+| eldkorg-a | Skare (genererad med Blender 5.3) | Proprietary-Own | Procedurell: tools/blender/granskogen_foremal.py | Krävs inte |
+| eldkorg-a-lod1 | Skare (genererad med Blender 5.3) | Proprietary-Own | Procedurell: tools/blender/granskogen_foremal.py | Krävs inte |
+| vedtrave-a | Skare (genererad med Blender 5.3) | Proprietary-Own | Procedurell: tools/blender/granskogen_foremal.py | Krävs inte |
+| vedtrave-a-lod1 | Skare (genererad med Blender 5.3) | Proprietary-Own | Procedurell: tools/blender/granskogen_foremal.py | Krävs inte |
+| vedtrave-a-lod2 | Skare (genererad med Blender 5.3) | Proprietary-Own | Procedurell: tools/blender/granskogen_foremal.py | Krävs inte |
+| vedtrave-b | Skare (genererad med Blender 5.3) | Proprietary-Own | Procedurell: tools/blender/granskogen_foremal.py | Krävs inte |
+| vedtrave-b-lod1 | Skare (genererad med Blender 5.3) | Proprietary-Own | Procedurell: tools/blender/granskogen_foremal.py | Krävs inte |
+| vedtrave-b-lod2 | Skare (genererad med Blender 5.3) | Proprietary-Own | Procedurell: tools/blender/granskogen_foremal.py | Krävs inte |
+| vatskestation | Skare-projektet (produktägaren), genererad med Meshy; matt material, LOD och skalning med Blender 5.3 | CC-BY-4.0 | AI-utkast (Meshy): tools/blender/import_textured.py | Skare-projektet, genererad med Meshy (meshy.ai) |
+| vatskestation-lod1 | Skare-projektet (produktägaren), genererad med Meshy; matt material, LOD och skalning med Blender 5.3 | CC-BY-4.0 | AI-utkast (Meshy): tools/blender/import_textured.py | Skare-projektet, genererad med Meshy (meshy.ai) |
+| vatskestation-lod2 | Skare-projektet (produktägaren), genererad med Meshy; matt material, LOD och skalning med Blender 5.3 | CC-BY-4.0 | AI-utkast (Meshy): tools/blender/import_textured.py | Skare-projektet, genererad med Meshy (meshy.ai) |
+| radjur-betande | Skare-projektet (produktägaren), genererad med Meshy; matt material, LOD och skalning med Blender 5.3 | CC-BY-4.0 | AI-utkast (Meshy): tools/blender/import_textured.py | Skare-projektet, genererad med Meshy (meshy.ai) |
+| radjur-betande-lod1 | Skare-projektet (produktägaren), genererad med Meshy; matt material, LOD och skalning med Blender 5.3 | CC-BY-4.0 | AI-utkast (Meshy): tools/blender/import_textured.py | Skare-projektet, genererad med Meshy (meshy.ai) |
+| radjur-betande-lod2 | Skare-projektet (produktägaren), genererad med Meshy; matt material, LOD och skalning med Blender 5.3 | CC-BY-4.0 | AI-utkast (Meshy): tools/blender/import_textured.py | Skare-projektet, genererad med Meshy (meshy.ai) |
+| radjur-vaksamt | Skare-projektet (produktägaren), genererad med Meshy; matt material, LOD och skalning med Blender 5.3 | CC-BY-4.0 | AI-utkast (Meshy): tools/blender/import_textured.py | Skare-projektet, genererad med Meshy (meshy.ai) |
+| radjur-vaksamt-lod1 | Skare-projektet (produktägaren), genererad med Meshy; matt material, LOD och skalning med Blender 5.3 | CC-BY-4.0 | AI-utkast (Meshy): tools/blender/import_textured.py | Skare-projektet, genererad med Meshy (meshy.ai) |
+| radjur-vaksamt-lod2 | Skare-projektet (produktägaren), genererad med Meshy; matt material, LOD och skalning med Blender 5.3 | CC-BY-4.0 | AI-utkast (Meshy): tools/blender/import_textured.py | Skare-projektet, genererad med Meshy (meshy.ai) |
+| djur-rav | Quaternius (CC0) bearbetad av Skare | CC0-1.0 | Procedurell: tools/blender/djur_export.py | Krävs inte |
+| djur-husky | Quaternius (CC0) bearbetad av Skare | CC0-1.0 | Procedurell: tools/blender/djur_export.py | Krävs inte |
+| djur-ren | Quaternius (CC0) bearbetad av Skare | CC0-1.0 | Procedurell: tools/blender/ren_export.py | Krävs inte |

@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "inputHash": "07f1b6da",
+  "cellM": 16,
+  "minX": -6064,
+  "minZ": -3712,
+  "cols": 854,
+  "rows": 451,
+  "parts": [
+    "granskogen",
+    "fjallet",
+    "mora",
+    "stockholm",
+    "trollhattan"
+  ],
+  "regions": [
+    {
+      "world": "stockholm",
+      "offset": {
+        "x": 5632,
+        "z": 1536,
+        "y": 305
+      },
+      "rect": {
+        "minX": -2048,
+        "minZ": -1664,
+        "maxX": 1664,
+        "maxZ": 1664
+      }
+    },
+    {
+      "world": "trollhattan",
+      "offset": {
+        "x": -4096,
+        "z": -128,
+        "y": 260
+      },
+      "rect": {
+        "minX": -1664,
+        "minZ": -2176,
+        "maxX": 1664,
+        "maxZ": 1408
+      }
+    }
+  ],
+  "buildings": 6398
+}
