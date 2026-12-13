@@ -1,9 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://getskare.stream/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://getskare.stream/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://getskare.stream/en/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getskare.stream/en/" />
+  </url>
+  <url>
+    <loc>https://getskare.stream/en/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://getskare.stream/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://getskare.stream/en/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getskare.stream/en/" />
   </url>
   <url>
     <loc>https://getskare.stream/nyheter.html</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://getskare.stream/nyheter.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://getskare.stream/en/nyheter.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getskare.stream/en/nyheter.html" />
+  </url>
+  <url>
+    <loc>https://getskare.stream/en/nyheter.html</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://getskare.stream/nyheter.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://getskare.stream/en/nyheter.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getskare.stream/en/nyheter.html" />
   </url>
 </urlset>

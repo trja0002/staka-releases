@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>News – Skare</title>
+    <meta
+      name="description"
+      content="What's new in each version of Skare, and what we're working on in the next sprint."
+    />
+    <link rel="icon" href="../icons/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="../icons/favicon-48.png" sizes="48x48" type="image/png" />
+    <link rel="icon" href="../icons/favicon-32.png" sizes="32x32" type="image/png" />
+    <link rel="icon" href="../icons/favicon-16.png" sizes="16x16" type="image/png" />
+    <link rel="apple-touch-icon" href="../icons/apple-touch-icon.png" />
+
+    <link rel="canonical" href="https://getskare.stream/en/nyheter.html" />
+    <link rel="alternate" hreflang="sv" href="https://getskare.stream/nyheter.html" />
+    <link rel="alternate" hreflang="en" href="https://getskare.stream/en/nyheter.html" />
+    <link rel="alternate" hreflang="x-default" href="https://getskare.stream/en/nyheter.html" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Skare" />
+    <meta property="og:locale" content="en_GB" />
+    <meta property="og:locale:alternate" content="sv_SE" />
+    <meta property="og:url" content="https://getskare.stream/en/nyheter.html" />
+    <meta property="og:title" content="News – Skare" />
+    <meta property="og:image" content="https://getskare.stream/media/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script>
+      // Stängd banderoll döljs före första målningen (valet sparas av site.js).
+      try {
+        if (localStorage.getItem('staka-site-banner') === 'alpha-v1')
+          document.documentElement.classList.add('banner-closed');
+      } catch {}
+    </script>
+    <script type="module" crossorigin src="../assets/site-DeSbepKw.js"></script>
+    <link rel="stylesheet" crossorigin href="../assets/site-DmUmep8Y.css">
+  </head>
+  <body class="draft-a news">
+    <div class="banner" data-banner role="note" aria-label="About this version">
+      <p><strong><span data-name>Skare</span> is in early alpha</strong> and changes fast. The source code will be released under MIT when we reach version 1, once the codebase has settled.</p>
+      <button type="button" class="banner-close" data-banner-close aria-label="Close the message">
+        ×
+      </button>
+    </div>
+    <header class="top">
+      <a class="brand" href="index.html"
+        ><picture
+          ><source srcset="../media/skare-sidhuvud-ljus.svg" media="(prefers-color-scheme: light)" />
+          <img src="../media/skare-sidhuvud.svg" alt="Skare" width="172" height="66" /></picture
+      ></a>
+      <nav aria-label="Pages">
+        <a class="keep" href="index.html">Home</a
+        ><a class="keep" href="nyheter.html" aria-current="page">News</a
+        ><a class="keep" href="galleri.html">Gallery</a
+        ><a href="index.html#ladda-ned" class="pill">Download</a
+        ><a class="lang-link keep" href="../nyheter.html" hreflang="sv" lang="sv" title="Svenska" aria-label="Svenska" data-lang-link><svg class="lang-flag" viewBox="0 0 30 30" aria-hidden="true" focusable="false"><defs><clipPath id="flag-sv-r"><circle cx="15" cy="15" r="15"/></clipPath><radialGradient id="flag-sv-g" cx="0.35" cy="0.22" r="0.75"><stop offset="0" stop-color="#fff" stop-opacity="0.38"/><stop offset="0.45" stop-color="#fff" stop-opacity="0.05"/><stop offset="1" stop-color="#000" stop-opacity="0.22"/></radialGradient></defs><g clip-path="url(#flag-sv-r)"><rect width="30" height="30" fill="#2a6db0"/><rect x="8.5" width="5.6" height="30" fill="#ffcd3c"/><rect y="12.2" width="30" height="5.6" fill="#ffcd3c"/><circle cx="15" cy="15" r="15" fill="url(#flag-sv-g)"/></g><circle cx="15" cy="15" r="14.4" fill="none" stroke="#f4f8fc" stroke-opacity="0.55" stroke-width="1.2"/><path d="M2.9 6.6A15.3 15.3 0 0 1 27.1 6.6c-1.2.9-2.5.9-3.5.2-.8 1.7-2.4 2.1-3.5.9-1.1 1-2.6 1-3.6 0-1 2-3.2 2.3-4.3.2-1.4.9-3 .8-3.9-.4-1.3.9-3 .8-4.6-.3Z" fill="#9fc0e0" opacity="0.85" transform="translate(0 0.7)"/><path d="M2.9 6.6A15.3 15.3 0 0 1 27.1 6.6c-1.2.9-2.5.9-3.5.2-.8 1.7-2.4 2.1-3.5.9-1.1 1-2.6 1-3.6 0-1 2-3.2 2.3-4.3.2-1.4.9-3 .8-3.9-.4-1.3.9-3 .8-4.6-.3Z" fill="#f4f8fc"/><path d="M6.2 4.1C8.6 2.2 11.6 1.2 15 1.2" stroke="#fff" stroke-width="0.9" stroke-linecap="round" fill="none"/></svg></a>
+      </nav>
+    </header>
+    <main>
+      <section class="n-intro">
+        <p class="eyebrow">News</p>
+        <h1>What's new, <em>and what's coming.</em></h1>
+        <p class="lead">We release a new version when a sprint is done. Here is what each version gave you, and what we're working on right now.</p>
+        <ol class="n-track" aria-label="Versions and sprints">
+          <li class="done">
+            <a href="#v0-2-0"><b>0.2.0</b><small>25 Nov</small></a>
+          </li>
+          <li class="done">
+            <a href="#v0-3-0"><b>0.3.0</b><small>26 Nov</small></a>
+          </li>
+          <li class="done">
+            <a href="#v0-4-0"><b>0.4.0</b><small>28 Nov</small></a>
+          </li>
+          <li class="done">
+            <a href="#v0-5-0"><b>0.5.0</b><small>1 Dec</small></a>
+          </li>
+          <li class="done">
+            <a href="#v0-6-0"><b>0.6.0</b><small>7 Dec</small></a>
+          </li>
+          <li class="done">
+            <a href="#v0-7-0"><b>0.7.0</b><small>12 Dec</small></a>
+          </li>
+          <li class="done current">
+            <a href="#v0-8-0"><b>0.8.0</b><small>13 Dec</small></a>
+          </li>
+          <li class="next">
+            <a href="#sprint-0-9"><b>0.9</b><small>planned</small></a>
+          </li>
+        </ol>
+      </section>
+
+      <section id="versioner" class="n-block">
+        <p class="eyebrow">Part 1</p>
+        <h2>News by version</h2>
+
+        <article id="v0-8-0" class="n-release latest">
+          <header>
+            <h3><span data-name>Skare</span> 0.8.0</h3>
+            <time datetime="2026-12-13">13 December 2026</time>
+            <span class="n-tag">Latest</span>
+          </header>
+          <p class="n-lead">The trail leads on from world to world, and you can see what the resistance did.</p>
+          <div class="n-groups">
+            <div>
+              <h4>The trails</h4>
+              <ul>
+                <li>Four trails cross the seams between worlds, for example from Mora on into Granskogen. You find them in a group of their own in the trail picker.</li>
+                <li>After the end of a trail the route alternates, so you do not come back to the same loop. Choose Alternate, Forward or Reverse in the trail picker.</li>
+                <li>The turn at the end of a trail is a curve.</li>
+                <li>The elevation profile at the top keeps going after the finish: a stretch of what is coming and what you have skied.</li>
+                <li>Signs and gates work in both directions.</li>
+                <li>The world map has no dark corners and stays sharp when you zoom in.</li>
+              </ul>
+            </div>
+            <div>
+              <h4>Resistance</h4>
+              <ul>
+                <li>The drag factor is saved for every interval, so you can change the damper between them.</li>
+                <li>You see it at every interval in the history, the analysis and the summary, and on the interval card and in the text on Strava.</li>
+                <li>The interval cards are preselected when you upload to Strava, and the text ends with a link to Skare.</li>
+              </ul>
+            </div>
+            <div>
+              <h4>The ghosts and the gate</h4>
+              <ul>
+                <li>Two ghosts ski along: your best time and the workout's target. Each has its own shade of blue and a small marker above the head.</li>
+                <li>The gate at a new block shows from a distance and celebrates with spectators, flares and fireworks.</li>
+              </ul>
+            </div>
+            <div>
+              <h4>The skier</h4>
+              <ul>
+                <li>Look in Profile: colour for jacket, tights, hat, mittens, skis and poles, with the skier beside it so every choice shows at once.</li>
+                <li>New garments: a vest, a buff and sunglasses.</li>
+              </ul>
+            </div>
+            <div>
+              <h4>Workouts</h4>
+              <ul>
+                <li>Short intervals show as one connected series in the bar profile, and long names break where they should.</li>
+                <li>The 30 new workouts have been skied through and corrected. The summary suggests the next workout in the series.</li>
+                <li>Set the damper after the session. With the SkiErg connected, the drag factor is read and Skare suggests a damper setting (experimental).</li>
+              </ul>
+            </div>
+            <div>
+              <h4>Swedish and English</h4>
+              <ul>
+                <li>The whole app is available in Swedish and English: the ride, the HUD, the summary, the history and Profile. Only place names stay as they are.</li>
+                <li>A new profile follows your computer's language, and you switch with the flags in Profile. All 77 workouts have English texts, and the website is available in English.</li>
+              </ul>
+            </div>
+            <div>
+              <h4>Your data</h4>
+              <ul>
+                <li>The "Simulated skier" status on the home screen connects the SkiErg with one click.</li>
+                <li>The web app asks the browser to keep your workouts, so Safari does not clear the history. The status shows in Profile.</li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+        <details id="v0-7-0" class="n-release">
+          <summary>
+            <h3><span data-name>Skare</span> 0.7.0</h3>
+            <time datetime="2026-12-12">12 December 2026</time>
+            <span class="n-sum">The trails are composed</span>
+          </summary>
+          <ul class="n-list">
+            <li>Granskogen's core is made scene by scene: a log pile, a hunting tower, windfall, a fire basket and a feed station where the roe deer stand at the edge.</li>
+            <li>A bear on the crest of Björnbacken.</li>
+            <li>Trollskogsrundan and Björndalsslingan with Jättedösen on the ridge.</li>
+            <li>The trail picker shows the whole world: Granskogen, the fells, Mora, Stockholm and Trollhättan.</li>
+            <li>Månskogen: Trollskogen has its own light with silver-blue snow, a moon and glowing mushrooms.</li>
+            <li>A new skier with a wardrobe: choose a woman or a man in Profile and dress in a race jacket, tights and a headband.</li>
+            <li>New spectators who turn towards you and cheer.</li>
+            <li>A portal at every block change and a big 3, 2, 1 countdown before "Go!".</li>
+            <li>30 new workouts, 77 in the library, with series that suggest the next step.</li>
+            <li>Sync your sessions between computers, with a guide in Profile.</li>
+            <li>Upload to Strava with one button right after the session (experimental).</li>
+          </ul>
+        </details>
+
+        <details id="v0-6-0" class="n-release">
+          <summary>
+            <h3><span data-name>Skare</span> 0.6.0</h3>
+            <time datetime="2026-12-07">7 December 2026</time>
+            <span class="n-sum">The worlds connect</span>
+          </summary>
+          <ul class="n-list">
+            <li>From Granskogen you ski on to Stockholm and Trollhättan along their own trails, with no loading screen.</li>
+            <li>At forks you pick your route on a card.</li>
+            <li>Trollhättan: Björndalen with Skidstugan, Trollskogen and a trail bridge over the ice.</li>
+            <li>A new cartoon skier with their own double-poling motion, and Koda at Fälten.</li>
+            <li>The nearest part is built first and the rest while you ski, so you get onto the trail faster.</li>
+            <li>Run Skare directly in the browser, and install it as an app in Chrome and Edge.</li>
+          </ul>
+        </details>
+
+        <details id="v0-5-0" class="n-release">
+          <summary>
+            <h3><span data-name>Skare</span> 0.5.0</h3>
+            <time datetime="2026-12-01">1 December 2026</time>
+            <span class="n-sum">A new winter style</span>
+          </summary>
+          <ul class="n-list">
+            <li>Bright winter light, blue shadowed snow and dense spruce forests with snow on the branches.</li>
+            <li>A stadium with arena buildings, a timing board, a wax hut and a new start and finish portal.</li>
+            <li>The switchbacks with spruces in groups and more skiers on the hills.</li>
+            <li>Mora with thick snow on the roofs, ice fishing and reindeer on the ice.</li>
+            <li>Storkyrkan and Börshuset in Stockholm, and lanterns along the trails in Granskogen.</li>
+            <li>Rounder spectators cheering in groups, and every skier double poles all the time.</li>
+            <li>Menus respond instantly while the 3D world rests.</li>
+          </ul>
+        </details>
+
+        <details id="v0-4-0" class="n-release">
+          <summary>
+            <h3><span data-name>Skare</span> 0.4.0</h3>
+            <time datetime="2026-11-28">28 November 2026</time>
+            <span class="n-sum">Faster and better looking</span>
+          </summary>
+          <ul class="n-list">
+            <li>Menus respond instantly, and you change trails without the app restarting.</li>
+            <li>The graphics level is chosen automatically, and the resolution follows your computer.</li>
+            <li>The workout library by length, with tags, filters and three new workouts of over an hour.</li>
+            <li>Twelve new trails in Granskogen, and a trail picker with time, a list and a map.</li>
+            <li>The ride carries on past the finish, and the turns at junctions are smoother.</li>
+            <li>New light, and skiers, animals and events that are different every time.</li>
+            <li>Finish, export and upload to Strava in one place.</li>
+          </ul>
+        </details>
+
+        <details id="v0-3-0" class="n-release">
+          <summary>
+            <h3><span data-name>Skare</span> 0.3.0</h3>
+            <time datetime="2026-11-26">26 November 2026</time>
+            <span class="n-sum">Analysis at the centre</span>
+          </summary>
+          <ul class="n-list">
+            <li>The overview is the new home screen: your form, FTP, latest session and week at a glance.</li>
+            <li>Session analysis with a chart, intervals and a comparison with last time, also for free rides.</li>
+            <li>Insights in plain words: personal bests, changes in critical power and suggestions for a new FTP.</li>
+            <li>Pictures from the session to share, and pictures of the world from the start, the crests and the finish.</li>
+            <li>Route choices at the end of a lap and at forks in Granskogen.</li>
+            <li>The interval ghost: race the same interval from last time.</li>
+            <li>Several users, each with their own history and FTP.</li>
+            <li>Backup to a folder you choose, and export as FIT.</li>
+            <li>You see the hills and feel the speed: the camera follows the slope and snow swirls on the descents.</li>
+            <li>Shops, shop windows and a Christmas market in the streets of Stockholm and Mora.</li>
+          </ul>
+        </details>
+
+        <details id="v0-2-0" class="n-release">
+          <summary>
+            <h3><span data-name>Skare</span> 0.2.0</h3>
+            <time datetime="2026-11-25">25 November 2026</time>
+            <span class="n-sum">First version to download</span>
+          </summary>
+          <ul class="n-list">
+            <li>New name and new icon. Your history and settings come along.</li>
+            <li>Train in another app: the SkiErg becomes a power meter over Bluetooth, and the session is still saved with you.</li>
+            <li>Stockholm: the Gamla stan sprint, 2.3 km on a winter evening from the alleys out onto the ice under the bridges.</li>
+            <li>More life around the trail: a T-bar lift, ice fishers, a dog sled, an elk, crows and spectators.</li>
+            <li>Mark the moment: press O to save the spot and a picture.</li>
+            <li>Nicer buildings, bridges, animals and ski resort.</li>
+          </ul>
+        </details>
+      </section>
+
+      <section id="pa-gang" class="n-block">
+        <p class="eyebrow">Part 2</p>
+        <h2>Coming up</h2>
+        <p class="lead">This is what we're working on, sprint by sprint. The order may change.</p>
+        <div class="n-sprints">
+          <article id="sprint-0-9" class="n-sprint next">
+            <p class="n-status"><span class="dot" aria-hidden="true"></span>Planned</p>
+            <h3>Sprint 0.9 · <em>Being planned</em></h3>
+            <p>This is on the list, but nothing is decided.</p>
+            <ul>
+              <li>Light along the rooflines in Stockholm.</li>
+              <li>A higher graphics level for the desktop app.</li>
+            </ul>
+          </article>
+          <article id="senare" class="n-sprint">
+            <p class="n-status"><span class="dot" aria-hidden="true"></span>Later</p>
+            <h3>After 0.8</h3>
+            <ul>
+              <li>Every interval becomes its own race: your ten best attempts start beside you.</li>
+              <li>Live workouts with coaching on the climbs.</li>
+            </ul>
+          </article>
+        </div>
+        <p class="aside n-note">We don't promise dates. If you want the latest version, it's always under <a href="index.html#ladda-ned">Download</a>.</p>
+      </section>
+    </main>
+    <footer>
+      <span
+        ><span data-name>Skare</span> · always free · Concept2, SkiErg and Strava belong to their owners</span
+      ><a href="index.html">To the home page</a>
+    </footer>
+  </body>
+</html>

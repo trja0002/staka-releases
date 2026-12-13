@@ -1,0 +1,662 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Skare – virtual cross-country skiing for the SkiErg</title>
+    <meta
+      name="description"
+      content="Free app for the Concept2 SkiErg: ski through Granskogen, Mora and Stockholm with 77 workouts, FTP-based targets and a ghost of your best. No account."
+    />
+    <link rel="icon" href="../icons/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="../icons/favicon-48.png" sizes="48x48" type="image/png" />
+    <link rel="icon" href="../icons/favicon-32.png" sizes="32x32" type="image/png" />
+    <link rel="icon" href="../icons/favicon-16.png" sizes="16x16" type="image/png" />
+    <link rel="apple-touch-icon" href="../icons/apple-touch-icon.png" />
+
+    <link rel="canonical" href="https://getskare.stream/en/" />
+    <link rel="alternate" hreflang="sv" href="https://getskare.stream/" />
+    <link rel="alternate" hreflang="en" href="https://getskare.stream/en/" />
+    <link rel="alternate" hreflang="x-default" href="https://getskare.stream/en/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Skare" />
+    <meta property="og:locale" content="en_GB" />
+    <meta property="og:locale:alternate" content="sv_SE" />
+    <meta property="og:url" content="https://getskare.stream/en/" />
+    <meta property="og:title" content="Skare – virtual cross-country skiing for the SkiErg" />
+    <meta property="og:image" content="https://getskare.stream/media/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:video" content="https://getskare.stream/media/skare-trailer-30-en.mp4" />
+    <meta property="og:video:type" content="video/mp4" />
+    <meta property="og:video:width" content="1920" />
+    <meta property="og:video:height" content="1080" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"VideoObject","name":"Skare – trailer","description":"Skare 0.8: Granskogen, Stockholm and Trollhättan, 77 workouts and two ghosts.","thumbnailUrl":"https://getskare.stream/media/skare-trailer-en.webp","contentUrl":"https://getskare.stream/media/skare-trailer-en.mp4","uploadDate":"2026-12-12","duration":"PT1M30S","inLanguage":"en"}</script>
+    <script>
+      // Stängd banderoll döljs före första målningen (valet sparas av site.js).
+      try {
+        if (localStorage.getItem('staka-site-banner') === 'alpha-v1')
+          document.documentElement.classList.add('banner-closed');
+      } catch {}
+    </script>
+    <script type="module" crossorigin src="../assets/site-DeSbepKw.js"></script>
+    <link rel="stylesheet" crossorigin href="../assets/site-DmUmep8Y.css">
+  </head>
+  <body class="draft-a">
+    <div class="banner" data-banner role="note" aria-label="About this version">
+      <p><strong><span data-name>Skare</span> is in early alpha</strong> and changes fast. The source code will be released under MIT when we reach version 1, once the codebase has settled.</p>
+      <button type="button" class="banner-close" data-banner-close aria-label="Close the message">
+        ×
+      </button>
+    </div>
+    <header class="top">
+      <a class="brand" href="#hjalte"
+        ><picture
+          ><source srcset="../media/skare-sidhuvud-ljus.svg" media="(prefers-color-scheme: light)" />
+          <img src="../media/skare-sidhuvud.svg" alt="Skare" width="172" height="66" /></picture
+      ></a>
+      <nav aria-label="Sections">
+        <a href="#hemma">How it works</a><a href="#bryggan">The Bridge</a
+        ><a href="#fragor">FAQ</a><a class="keep" href="nyheter.html">News</a
+        ><a class="keep" href="galleri.html">Gallery</a
+        ><a href="#ladda-ned" class="pill">Download</a
+        ><a class="lang-link keep" href="../" hreflang="sv" lang="sv" title="Svenska" aria-label="Svenska" data-lang-link><svg class="lang-flag" viewBox="0 0 30 30" aria-hidden="true" focusable="false"><defs><clipPath id="flag-sv-r"><circle cx="15" cy="15" r="15"/></clipPath><radialGradient id="flag-sv-g" cx="0.35" cy="0.22" r="0.75"><stop offset="0" stop-color="#fff" stop-opacity="0.38"/><stop offset="0.45" stop-color="#fff" stop-opacity="0.05"/><stop offset="1" stop-color="#000" stop-opacity="0.22"/></radialGradient></defs><g clip-path="url(#flag-sv-r)"><rect width="30" height="30" fill="#2a6db0"/><rect x="8.5" width="5.6" height="30" fill="#ffcd3c"/><rect y="12.2" width="30" height="5.6" fill="#ffcd3c"/><circle cx="15" cy="15" r="15" fill="url(#flag-sv-g)"/></g><circle cx="15" cy="15" r="14.4" fill="none" stroke="#f4f8fc" stroke-opacity="0.55" stroke-width="1.2"/><path d="M2.9 6.6A15.3 15.3 0 0 1 27.1 6.6c-1.2.9-2.5.9-3.5.2-.8 1.7-2.4 2.1-3.5.9-1.1 1-2.6 1-3.6 0-1 2-3.2 2.3-4.3.2-1.4.9-3 .8-3.9-.4-1.3.9-3 .8-4.6-.3Z" fill="#9fc0e0" opacity="0.85" transform="translate(0 0.7)"/><path d="M2.9 6.6A15.3 15.3 0 0 1 27.1 6.6c-1.2.9-2.5.9-3.5.2-.8 1.7-2.4 2.1-3.5.9-1.1 1-2.6 1-3.6 0-1 2-3.2 2.3-4.3.2-1.4.9-3 .8-3.9-.4-1.3.9-3 .8-4.6-.3Z" fill="#f4f8fc"/><path d="M6.2 4.1C8.6 2.2 11.6 1.2 15 1.2" stroke="#fff" stroke-width="0.9" stroke-linecap="round" fill="none"/></svg></a>
+      </nav>
+    </header>
+    <main>
+      <!--
+        Kapitelfilmen (produktägaren 2026-12-12, riktning A): hjälten, trailern och kapitlen är alltid mörka; resten av
+        sidan följer ljust och mörkt läge. Ingen text om upplägget: ordningen och klippen bär berättelsen, klockslagen i
+        kanten bär "en dag" underförstått, och varje kapitel har ett konkret ord (en plats, en siffra i bild), en kort
+        rubrik och högst en rad fakta. Klippen är dagens tills producentens loopar finns (kap-<id>, docs/release.md).
+      -->
+      <div class="film-del">
+        <section id="hjalte" class="hero">
+          <div class="hero-bg">
+            <figure class="clip">
+              <picture
+                ><source
+                  media="(max-width: 820px) and (orientation: portrait)"
+                  srcset="../media/a-hjalte-916.webp" />
+                <img
+                  class="hero-still"
+                  src="../media/a-hjalte.webp"
+                  srcset="../media/a-hjalte-768.webp 768w, ../media/a-hjalte-1280.webp 1280w, ../media/a-hjalte.webp 1920w"
+                  sizes="100vw"
+                  alt=""
+                  fetchpriority="high"
+                  decoding="async"
+              /></picture>
+              <video data-loop data-hero muted loop playsinline preload="none" aria-hidden="true">
+                <source
+                  media="(max-width: 820px) and (orientation: portrait)"
+                  src="../media/a-hjalte-916.webm"
+                  type="video/webm; codecs=av01.0.05M.08"
+                />
+                <source
+                  media="(max-width: 820px) and (orientation: portrait)"
+                  src="../media/a-hjalte-916.mp4"
+                  type="video/mp4"
+                />
+                <source media="(max-width: 820px)" src="../media/a-hjalte-540.mp4" type="video/mp4" />
+                <source src="../media/a-hjalte.webm" type="video/webm; codecs=av01.0.08M.08" />
+                <source src="../media/a-hjalte.mp4" type="video/mp4" />
+              </video>
+            </figure>
+          </div>
+          <p class="eyebrow">Free app for the Concept2 SkiErg · Mac and browser</p>
+          <h1>Your SkiErg has somewhere to go.</h1>
+          <p class="cta">
+            <a class="btn" data-download href="#ladda-ned"
+              ><span data-dl-label>Download for Mac</span></a
+            ><a class="btn alt" data-webapp href="../app/" target="_blank" rel="noopener"
+              >Run in the browser</a
+            ><a class="ghost" href="#hemma">How it works</a
+            ><a class="ghost play-link" href="#trailer" data-trailer-start
+              ><span class="play-icon" aria-hidden="true"></span><span>Watch the trailer</span>
+              <span class="dur">1:30</span></a
+            >
+          </p>
+          <p class="small" data-webapp-hint>SkiErg over USB needs Chrome or Edge. Bluetooth to Zwift needs the desktop app.</p>
+        </section>
+
+        <section id="trailer" class="trailer" data-trailer>
+          <!-- Ingen synlig rubrik: filmen talar själv (produktägaren 2026-12-12). Rubriken finns för skärmläsare. -->
+          <h2 class="sr-only">Trailer</h2>
+          <div class="trailer-frame" data-trailer-frame>
+            <a
+              class="trailer-play"
+              href="../media/skare-trailer-en.mp4"
+              data-trailer-play
+              aria-label="Play the trailer"
+            >
+              <img
+                src="../media/skare-trailer-en.webp"
+                srcset="../media/skare-trailer-en-960.webp 960w, ../media/skare-trailer-en.webp 1920w"
+                sizes="(max-width: 1180px) 100vw, 1180px"
+                alt=""
+                width="1920"
+                height="1080"
+                loading="lazy"
+                decoding="async"
+              />
+              <span class="trailer-button" aria-hidden="true"></span>
+            </a>
+          </div>
+          <div class="trailer-pick" role="group" aria-label="Choose a version">
+            <button type="button" data-trailer-pick="skare-trailer" aria-pressed="true">
+              <span>Full trailer</span> <span class="dur">1:30</span></button
+            ><button type="button" data-trailer-pick="skare-trailer-30" aria-pressed="false">
+              <span>Short version</span> <span class="dur">0:30</span>
+            </button>
+          </div>
+        </section>
+        <!--
+          Fast innehåll mellan filmkapitlen, rytm A (produktägaren 2026-12-13): påståendet efter trailern, korten efter
+          passet, siffrorna efter portalen och svaren sist. Texterna är copywriterns (docs/marknad/fast-innehall-0-8.md).
+          Blocken följer ljust och mörkt läge; kapitlen är alltid mörka, så växlingen ger sidan dess rytm.
+        -->
+        <section class="fast pastaende">
+          <p><span data-name>Skare</span> puts your SkiErg workout out on the trail, with your target in watts ahead of you and last time right beside you.</p>
+        </section>
+
+        <nav class="dagen" aria-label="Chapters" data-dagen>
+          <a href="#hemma"
+            ><time>06:52</time
+            ><span class="sr-only">Threshold today. Distance on Sunday.</span></a
+          ><a href="#starten"
+            ><time>07:05</time><span class="sr-only">Plug in the SkiErg and go.</span></a
+          ><a href="#passet"
+            ><time>07:20</time><span class="sr-only">Your target in watts follows your FTP.</span></a
+          ><a href="#ghosterna"
+            ><time>07:31</time
+            ><span class="sr-only">Your personal best skis alongside you.</span></a
+          ><a href="#portalen"
+            ><time>07:36</time
+            ><span class="sr-only">You take the workout one block at a time.</span></a
+          ><a href="#granskogen"
+            ><time>07:48</time><span class="sr-only">An hour goes faster out here.</span></a
+          ><a href="#stockholm"
+            ><time>08:02</time
+            ><span class="sr-only">The trail runs under the bridges, out on the ice.</span></a
+          ><a href="#trollhattan"
+            ><time>08:10</time
+            ><span class="sr-only">When you know Granskogen by heart, go further.</span></a
+          ><a href="#efterat"
+            ><time>08:31</time
+            ><span class="sr-only"
+              >19&nbsp;of&nbsp;27 intervals better than last time.</span
+            ></a
+          >
+        </nav>
+        <section class="kap bild" id="hemma" aria-labelledby="hemma-h" style="--fokus: 50% 30%">
+          <div class="scen">
+            <div class="film">
+              <video
+                data-klipp="../media/kap-hemma-en"
+                data-staende
+                muted
+                loop
+                playsinline
+                preload="none"
+                aria-hidden="true"
+              ></video>
+            </div>
+            <div class="ord" aria-hidden="true"><span>77</span></div>
+            <div class="text">
+              <h2 id="hemma-h">Threshold today. Distance on Sunday.</h2>
+              <p class="fakta">77 workouts with targets based on your FTP, in series that line up the next one.</p>
+            </div>
+          </div>
+        </section>
+        <section class="kap" id="starten" aria-labelledby="starten-h" style="--fokus: 50% 55%">
+          <div class="scen">
+            <div class="film">
+              <video
+                data-klipp="../media/kap-starten-en"
+                data-staende
+                muted
+                loop
+                playsinline
+                preload="none"
+                aria-hidden="true"
+              ></video>
+            </div>
+            <div class="ord" aria-hidden="true"><span>Go!</span></div>
+            <div class="text">
+              <h2 id="starten-h">Plug in the SkiErg and go.</h2>
+              <p class="fakta">One USB cable, nothing to set up.</p>
+            </div>
+          </div>
+        </section>
+        <section class="kap" id="passet" aria-labelledby="passet-h" style="--fokus: 50% 50%">
+          <div class="scen">
+            <div class="film">
+              <video
+                data-klipp="../media/kap-passet-en"
+                data-staende
+                muted
+                loop
+                playsinline
+                preload="none"
+                aria-hidden="true"
+              ></video>
+            </div>
+            <div class="ord" aria-hidden="true"><span>216 W</span></div>
+            <div class="text">
+              <h2 id="passet-h">Your target in watts follows your FTP.</h2>
+              <p class="fakta">Target 198–231 W at threshold. The drag factor is saved for every interval.</p>
+            </div>
+          </div>
+        </section>
+        <section class="fast" aria-labelledby="kort-h">
+          <h2 id="kort-h">More than the trail.</h2>
+          <div class="bento">
+            <article class="stor" style="--fokus: 50% 92%">
+              <img
+                src="../media/kort-efterat-en.webp"
+                alt="The summary after the workout, with the next workout in the series"
+                width="1200"
+                height="750"
+                loading="lazy"
+                decoding="async"
+              />
+              <div class="kort-text">
+                <h3>Your next workout is lined up.</h3>
+                <p>Two series, one for threshold and one for short intervals, suggest the next step when you finish.</p>
+              </div>
+            </article>
+            <article style="--fokus: 0% 50%">
+              <img
+                src="../media/kort-byggare-en.webp"
+                alt="The workout builder with blocks and repeats"
+                width="1200"
+                height="750"
+                loading="lazy"
+                decoding="async"
+              />
+              <div class="kort-text">
+                <h3>Build your own intervals.</h3>
+                <p>Blocks and repeats, with targets in watts from your FTP.</p>
+              </div>
+            </article>
+            <article>
+              <img
+                src="../media/kort-bibliotek-en.webp"
+                alt="The trail picker with the trails in Granskogen"
+                width="1200"
+                height="750"
+                loading="lazy"
+                decoding="async"
+              />
+              <div class="kort-text">
+                <h3>Trails for the time you have.</h3>
+                <p>30 trails from 1.8 to 19&nbsp;km, sorted by how long they take you.</p>
+              </div>
+            </article>
+            <article>
+              <img
+                src="../media/kort-strava-en.webp"
+                alt="The export dialog with Upload to Strava"
+                width="1200"
+                height="750"
+                loading="lazy"
+                decoding="async"
+              />
+              <div class="kort-text">
+                <h3>Strava, every interval included.</h3>
+                <p>Power and drag factor for each interval, from the Mac app or as a file.</p>
+              </div>
+            </article>
+            <article style="--fokus: 50% 100%">
+              <img
+                src="../media/kort-pass-en.webp"
+                alt="The display during the workout, heart rate at the bottom right"
+                width="1200"
+                height="750"
+                loading="lazy"
+                decoding="async"
+              />
+              <div class="kort-text">
+                <h3>Your heart rate strap works.</h3>
+                <p>Pair it with the SkiErg's monitor and your heart rate shows up in <span data-name>Skare</span>.</p>
+              </div>
+            </article>
+            <article class="bred" style="--fokus: 50% 55%">
+              <img
+                src="../media/kort-skymning-en.webp"
+                alt="The trail through the forest at dusk"
+                width="800"
+                height="450"
+                loading="lazy"
+                decoding="async"
+              />
+              <div class="kort-text">
+                <h3>Ride without a workout.</h3>
+                <p>A free ride on any trail, no targets to hold.</p>
+              </div>
+            </article>
+          </div>
+        </section>
+        <section class="kap" id="ghosterna" aria-labelledby="ghosterna-h" style="--fokus: 45% 50%">
+          <div class="scen">
+            <div class="film">
+              <video
+                data-klipp="../media/kap-ghosterna"
+                data-staende
+                muted
+                loop
+                playsinline
+                preload="none"
+                aria-hidden="true"
+              ></video>
+            </div>
+            <div class="ord" aria-hidden="true"><span>+2.4 s</span></div>
+            <div class="text">
+              <h2 id="ghosterna-h">Your personal best skis alongside you.</h2>
+              <p class="fakta">One ghost skis your best time, another the workout's target.</p>
+            </div>
+          </div>
+        </section>
+        <section class="kap" id="portalen" aria-labelledby="portalen-h" style="--fokus: 50% 50%">
+          <div class="scen">
+            <div class="film">
+              <video
+                data-klipp="../media/kap-portalen-en"
+                data-staende
+                muted
+                loop
+                playsinline
+                preload="none"
+                aria-hidden="true"
+              ></video>
+            </div>
+            <div class="ord" aria-hidden="true"><span>3 of 5</span></div>
+            <div class="text">
+              <h2 id="portalen-h">You take the workout one block at a time.</h2>
+              <p class="fakta">Five three-minute blocks at 220&nbsp;W, with a gate before each one.</p>
+            </div>
+          </div>
+        </section>
+        <section class="fast siffror" aria-label="In numbers">
+          <ul>
+            <li><b>77</b><span>workouts with targets from your FTP</span></li>
+            <li><b>30</b><span>trails, from 1.8 to 19&nbsp;km</span></li>
+            <li><b>1</b><span>USB cable to the SkiErg</span></li>
+            <li><b>Free</b><span>no account, no ads</span></li>
+          </ul>
+        </section>
+        <section
+          class="kap"
+          id="granskogen"
+          aria-labelledby="granskogen-h"
+          style="--fokus: 50% 50%"
+        >
+          <div class="scen">
+            <div class="film">
+              <video
+                data-klipp="../media/kap-granskogen"
+                data-staende
+                muted
+                loop
+                playsinline
+                preload="none"
+                aria-hidden="true"
+              ></video>
+            </div>
+            <div class="ord" aria-hidden="true"><span>Granskogen</span></div>
+            <div class="text">
+              <h2 id="granskogen-h">An hour goes faster out here.</h2>
+              <p class="fakta">The forest, the mountains and Mora are all connected, so the view keeps changing.</p>
+            </div>
+          </div>
+        </section>
+        <section class="kap" id="stockholm" aria-labelledby="stockholm-h" style="--fokus: 50% 50%">
+          <div class="scen">
+            <div class="film">
+              <video
+                data-klipp="../media/kap-stockholm"
+                data-staende
+                muted
+                loop
+                playsinline
+                preload="none"
+                aria-hidden="true"
+              ></video>
+            </div>
+            <div class="ord" aria-hidden="true"><span>Stockholm</span></div>
+            <div class="text">
+              <h2 id="stockholm-h">The trail runs under the bridges, out on the ice.</h2>
+              <p class="fakta">The Gamla stan sprint, 2.3&nbsp;km through the alleys on a winter evening.</p>
+            </div>
+          </div>
+        </section>
+        <section
+          class="kap"
+          id="trollhattan"
+          aria-labelledby="trollhattan-h"
+          style="--fokus: 50% 50%"
+        >
+          <div class="scen">
+            <div class="film">
+              <video
+                data-klipp="../media/kap-trollhattan"
+                data-staende
+                muted
+                loop
+                playsinline
+                preload="none"
+                aria-hidden="true"
+              ></video>
+            </div>
+            <div class="ord" aria-hidden="true"><span>Trollhättan</span></div>
+            <div class="text">
+              <h2 id="trollhattan-h">When you know Granskogen by heart, go further.</h2>
+              <p class="fakta">Over the trail bridge to Björndalen and on into Trollskogen.</p>
+            </div>
+          </div>
+        </section>
+        <section class="kap bild" id="efterat" aria-labelledby="efterat-h" style="--fokus: 50% 30%">
+          <div class="scen">
+            <div class="film">
+              <video
+                data-klipp="../media/kap-efterat-en"
+                data-staende
+                muted
+                loop
+                playsinline
+                preload="none"
+                aria-hidden="true"
+              ></video>
+            </div>
+            <div class="ord" aria-hidden="true"><span>−43.8 s</span></div>
+            <div class="text">
+              <h2 id="efterat-h">19&nbsp;of&nbsp;27 intervals better than last time.</h2>
+              <p class="fakta">Personal bests, FTP over time and drag factor per interval. To Strava in one click.</p>
+            </div>
+          </div>
+        </section>
+        <section class="fast svar" aria-labelledby="svar-h">
+          <h2 id="svar-h">Got a SkiErg and a computer? A&nbsp;USB cable is all that's missing.</h2>
+          <ol class="steg-lista">
+            <li>Download <span data-name>Skare</span> for Mac, or run it in Chrome or Edge.</li>
+            <li>Connect the SkiErg's monitor to your computer with USB.</li>
+            <li>Pick a workout, or today's, and go.</li>
+          </ol>
+          <dl>
+            <div>
+              <dt>What do I need?</dt>
+              <dd>A Concept2 SkiErg with a PM5, a USB cable, and either a Mac (macOS&nbsp;13 or later) or a computer with Chrome or Edge. The graphics adjust to your computer.</dd>
+            </div>
+            <div>
+              <dt>What does it cost?</dt>
+              <dd>Nothing, now or later. No account, no subscription, no ads.</dd>
+            </div>
+            <div>
+              <dt>Mac, Windows or browser?</dt>
+              <dd>The app is for Mac. On Windows and other computers, run <span data-name>Skare</span> in Chrome or Edge.</dd>
+            </div>
+            <div>
+              <dt>Can I ride in Zwift?</dt>
+              <dd>Yes, with the Bridge in the Mac app: <span data-name>Skare</span> shows up as a Bluetooth power meter. Power is scaled so your SkiErg FTP matches your cycling FTP.</dd>
+            </div>
+            <div>
+              <dt>Do I need to be able to ski?</dt>
+              <dd>No. You pull on the SkiErg as usual, and the skier on the trail follows every stroke.</dd>
+            </div>
+            <div>
+              <dt>Can I try it without a SkiErg?</dt>
+              <dd>Yes. A simulated skier takes you round the trails, and you set the power with the arrow keys.</dd>
+            </div>
+          </dl>
+          <a class="alla" href="#fragor">All questions</a>
+        </section>
+      </div>
+
+      <section id="bryggan" class="feature flip">
+        <div class="copy">
+          <h2>The Bridge takes the SkiErg to Zwift.</h2>
+          <p>Choose <em>Train in another app</em>. <span data-name>Skare</span> sends your power over Bluetooth as a power meter, converted for your profile. The session is still saved with you.</p>
+        </div>
+        <figure class="clip">
+          <video
+            data-loop
+            muted
+            loop
+            playsinline
+            preload="none"
+            aria-label="Animation from the app: the Bridge sending power"
+          >
+            <source src="../media/a-bryggan.webm" type="video/webm; codecs=av01.0.05M.08" />
+            <source src="../media/a-bryggan.mp4" type="video/mp4" />
+          </video>
+        </figure>
+        <ol class="flow" aria-label="Flow: SkiErg, computer, Bluetooth, another app">
+          <li><b>SkiErg</b><small>you double pole</small></li>
+          <li class="link"><span>USB</span></li>
+          <li><b>Computer</b><small>runs <span data-name>Skare</span></small></li>
+          <li class="link"></li>
+          <li><b>Bluetooth</b><small>as a power meter</small></li>
+          <li class="link"></li>
+          <li><b>Zwift or SYSTM</b><small>you ride with others</small></li>
+        </ol>
+      </section>
+
+      <!--
+        Nytt i senaste versionen. Vid släppet: byt versionen och datumet, rubriken och punkterna här och samma nycklar i
+        site/i18n/en.ts (bygget faller annars). Versionen måste vara desktop/package.json:s (pnpm test:site).
+      -->
+      <section id="nytt" class="news-teaser">
+        <div class="nt-head">
+          <p class="eyebrow">New in 0.8.0 · <time datetime="2026-12-13">13 December 2026</time></p>
+          <h2>The route changes, and resistance is as visible as power.</h2>
+          <a class="nt-more" href="nyheter.html">All news and what's coming</a>
+        </div>
+        <ul>
+          <li>Trails that cross the seams between worlds, for example from Mora on into Granskogen. After the finish the route changes instead of repeating the same loop.</li>
+          <li>The drag factor is saved for every interval and shows in the history, in the analysis and on Strava.</li>
+          <li>Two ghosts ski along: your best time and the workout's target. The gate at each new block celebrates with spectators, flares and fireworks.</li>
+          <li>Pick colours for jacket, tights, hat, mittens, skis and poles in Profile, and use Skare in Swedish or English.</li>
+        </ul>
+      </section>
+
+      <section id="ladda-ned" class="download">
+        <!--
+          Logotypen byggs ut som i trailerns slutbild (produktägaren 2026-12-12, scripts/trailer/grafik.ts titelLogo):
+          S-ikonen landar mitt i bild, och på nästa slag (0,75 s, 80 bpm) glider den på plats medan ordbilden dras fram
+          ur S:et. Samma fil två gånger, klippt till ikonen och ordbilden. Utan JavaScript och vid minskad rörelse står
+          logotypen färdig.
+        -->
+        <div class="logo-bygg" data-logo-bygg aria-hidden="true">
+          <picture class="lb-ord"
+            ><source srcset="../media/skare-sidhuvud-ljus.svg" media="(prefers-color-scheme: light)" />
+            <img
+              src="../media/skare-sidhuvud.svg"
+              alt=""
+              width="344"
+              height="132"
+              loading="lazy" /></picture
+          ><picture class="lb-ikon"
+            ><source srcset="../media/skare-sidhuvud-ljus.svg" media="(prefers-color-scheme: light)" />
+            <img src="../media/skare-sidhuvud.svg" alt="" width="344" height="132" loading="lazy"
+          /></picture>
+        </div>
+        <h2>Get <span data-name>Skare</span>.</h2>
+        <p class="cta">
+          <a class="btn big" data-download href="#installera"
+            ><span data-dl-label>Download for Mac</span></a
+          ><a class="btn big alt" data-webapp href="../app/" target="_blank" rel="noopener"
+            >Run in the browser</a
+          >
+        </p>
+        <p class="small" data-download-hint>macOS 13 or later, Apple Silicon and Intel.</p>
+        <p class="small" data-webapp-hint>SkiErg over USB needs Chrome or Edge. Bluetooth to Zwift needs the desktop app.</p>
+        <!-- Versionen fylls i av bygget ur desktop/package.json (site/vite.config.ts); den ändras aldrig för hand. -->
+        <p class="small">
+          Version <span data-version>0.8.0</span> ·
+          <span
+            >free · the source code will be released under MIT at version 1 · the app isn't signed, see the guide below.</span
+          >
+        </p>
+      </section>
+
+      <section id="installera" class="install">
+        <h2>How to open the app the first time.</h2>
+        <p class="lead">The app isn't signed, so your Mac warns you. That's normal.</p>
+        <ol>
+          <li>Open the disk image and drag the app to Applications.</li>
+          <li>Start the app. If macOS says it can't be opened, open <strong>System Settings → Privacy &amp; Security</strong>.</li>
+          <li>Scroll down to the message about the app and click <strong>Open Anyway</strong>. Confirm with your password.</li>
+          <li>If macOS instead says the app is <em>damaged</em>, run this in Terminal and start the app again: <pre><code>xattr -cr /Applications/<span data-name>Skare</span>.app</code></pre></li>
+        </ol>
+      </section>
+
+      <section id="fragor" class="faq">
+        <h2>Frequently asked questions</h2>
+        <details>
+          <summary>Why can't you ski together?</summary>
+          <p>Skiing together needs servers, and servers cost money every month. Then the app couldn't be free. The Bridge lets you ski with others in Zwift or similar apps.</p>
+        </details>
+        <details>
+          <summary>Is it cheating to let Zwift think the SkiErg is a bike?</summary>
+          <p>No. On a SkiErg most people put out fewer watts than on a bike. The Bridge converts with your cycling FTP divided by your SkiErg FTP, so 90 percent of SkiErg FTP becomes 90 percent of cycling FTP. The effort stays the same.</p>
+        </details>
+        <details>
+          <summary>Where does my data go?</summary>
+          <p>Nowhere. Your sessions are saved on your computer. The app has no accounts and no tracking. A button to delete all history in the app <span class="soon">coming</span></p>
+        </details>
+        <details>
+          <summary>Why is the app unsigned?</summary>
+          <p>Signing costs money at Apple, and that decision hasn't been made. That's why your computer warns you the first time. The installation guide shows how to get past it.</p>
+        </details>
+        <details>
+          <summary>Is the source code open?</summary>
+          <p>Not yet. The source code will be released under the MIT licence when we reach version 1, once the codebase has settled. The app is free to download already.</p>
+        </details>
+      </section>
+
+      <section id="oppen" class="open">
+        <div class="cols">
+          <div>
+            <h3>Graphics and sound</h3>
+            <p>Everything we use has open licences such as CC0, CC BY and MIT. The full list is in the app under Profile.</p>
+          </div>
+          <div>
+            <h3>Thanks</h3>
+            <p>To three.js, React, Poly Haven, ambientCG, Quaternius, Kenney and KayKit, and to everyone who made what we build on.</p>
+            <p class="small">Music in the trailer: <a href="https://www.scottbuckley.com.au">Aphelion</a> by Scott Buckley, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p>
+          </div>
+          <div>
+            <h3>Trademarks</h3>
+            <p>Concept2, SkiErg, Zwift and Wahoo belong to their owners. <span data-name>Skare</span> is an independent project. The names are here only to show what works together.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <span><span data-name>Skare</span> · always free</span
+      ><a href="#hjalte">Back to top</a>
+    </footer>
+  </body>
+</html>

@@ -15,9 +15,13 @@
     <link rel="apple-touch-icon" href="icons/apple-touch-icon.png" />
 
     <link rel="canonical" href="https://getskare.stream/nyheter.html" />
+    <link rel="alternate" hreflang="sv" href="https://getskare.stream/nyheter.html" />
+    <link rel="alternate" hreflang="en" href="https://getskare.stream/en/nyheter.html" />
+    <link rel="alternate" hreflang="x-default" href="https://getskare.stream/en/nyheter.html" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Skare" />
     <meta property="og:locale" content="sv_SE" />
+    <meta property="og:locale:alternate" content="en_GB" />
     <meta property="og:url" content="https://getskare.stream/nyheter.html" />
     <meta property="og:title" content="Nyheter – Skare" />
     <meta property="og:image" content="https://getskare.stream/media/og.png" />
@@ -31,12 +35,12 @@
           document.documentElement.classList.add('banner-closed');
       } catch {}
     </script>
-    <script type="module" crossorigin src="./assets/site-lXVrHrPZ.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/site-DPBT9yoG.css">
+    <script type="module" crossorigin src="./assets/site-DeSbepKw.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/site-DmUmep8Y.css">
   </head>
   <body class="draft-a news">
     <div class="banner" data-banner role="note" aria-label="Om versionen">
-      <p>
+      <p data-t>
         <strong><span data-name>Skare</span> är i tidig alpha</strong> och ändras snabbt. Källkoden
         släpps under MIT när vi når version 1, så att kodbasen hunnit bli stabil.
       </p>
@@ -46,260 +50,369 @@
     </div>
     <header class="top">
       <a class="brand" href="index.html"
-        ><img src="media/skare-sidhuvud.svg" alt="Skare" width="172" height="66"
-      /></a>
+        ><picture
+          ><source srcset="media/skare-sidhuvud-ljus.svg" media="(prefers-color-scheme: light)" />
+          <img src="media/skare-sidhuvud.svg" alt="Skare" width="172" height="66" /></picture
+      ></a>
       <nav aria-label="Sidor">
-        <a class="keep" href="index.html">Hem</a
-        ><a class="keep" href="nyheter.html" aria-current="page">Nyheter</a
-        ><a class="keep" href="galleri.html">Galleri</a
-        ><a href="index.html#ladda-ned" class="pill">Ladda ned</a>
+        <a data-t class="keep" href="index.html">Hem</a
+        ><a data-t class="keep" href="nyheter.html" aria-current="page">Nyheter</a
+        ><a data-t class="keep" href="galleri.html">Galleri</a
+        ><a data-t href="index.html#ladda-ned" class="pill">Ladda ned</a
+        ><a
+          class="lang-link keep"
+          href="en/nyheter.html"
+          hreflang="en"
+          lang="en"
+          title="English"
+          aria-label="English"
+          data-lang-link
+        ><svg class="lang-flag" viewBox="0 0 30 30" aria-hidden="true" focusable="false"><defs><clipPath id="flag-en-r"><circle cx="15" cy="15" r="15"/></clipPath><radialGradient id="flag-en-g" cx="0.35" cy="0.22" r="0.75"><stop offset="0" stop-color="#fff" stop-opacity="0.38"/><stop offset="0.45" stop-color="#fff" stop-opacity="0.05"/><stop offset="1" stop-color="#000" stop-opacity="0.22"/></radialGradient><clipPath id="flag-en-t"><path d="M30 15h30v15zv15H0zH0V0zV0h30z"/></clipPath></defs><g clip-path="url(#flag-en-r)"><g transform="translate(-15 0)"><rect width="60" height="30" fill="#24407f"/><path d="M0 0l60 30M60 0L0 30" stroke="#f4f8fc" stroke-width="6"/><path d="M0 0l60 30M60 0L0 30" stroke="#d6404a" stroke-width="4" clip-path="url(#flag-en-t)"/><path d="M30 0v30M0 15h60" stroke="#f4f8fc" stroke-width="10"/><path d="M30 0v30M0 15h60" stroke="#d6404a" stroke-width="6"/></g><circle cx="15" cy="15" r="15" fill="url(#flag-en-g)"/></g><circle cx="15" cy="15" r="14.4" fill="none" stroke="#f4f8fc" stroke-opacity="0.55" stroke-width="1.2"/><path d="M2.9 6.6A15.3 15.3 0 0 1 27.1 6.6c-1.2.9-2.5.9-3.5.2-.8 1.7-2.4 2.1-3.5.9-1.1 1-2.6 1-3.6 0-1 2-3.2 2.3-4.3.2-1.4.9-3 .8-3.9-.4-1.3.9-3 .8-4.6-.3Z" fill="#9fc0e0" opacity="0.85" transform="translate(0 0.7)"/><path d="M2.9 6.6A15.3 15.3 0 0 1 27.1 6.6c-1.2.9-2.5.9-3.5.2-.8 1.7-2.4 2.1-3.5.9-1.1 1-2.6 1-3.6 0-1 2-3.2 2.3-4.3.2-1.4.9-3 .8-3.9-.4-1.3.9-3 .8-4.6-.3Z" fill="#f4f8fc"/><path d="M6.2 4.1C8.6 2.2 11.6 1.2 15 1.2" stroke="#fff" stroke-width="0.9" stroke-linecap="round" fill="none"/></svg></a>
       </nav>
     </header>
     <main>
       <section class="n-intro">
-        <p class="eyebrow">Nyheter</p>
-        <h1>Vad som är nytt, <em>och vad som kommer.</em></h1>
-        <p class="lead">
+        <p data-t class="eyebrow">Nyheter</p>
+        <h1 data-t>Vad som är nytt, <em>och vad som kommer.</em></h1>
+        <p data-t class="lead">
           Vi släpper en ny version när en sprint är klar. Här står vad varje version gav dig, och
           vad vi arbetar på just nu.
         </p>
         <ol class="n-track" aria-label="Versioner och sprintar">
           <li class="done">
-            <a href="#v0-2-0"><b>0.2.0</b><small>25 nov</small></a>
+            <a href="#v0-2-0"><b>0.2.0</b><small data-t>25 nov</small></a>
           </li>
           <li class="done">
-            <a href="#v0-3-0"><b>0.3.0</b><small>26 nov</small></a>
+            <a href="#v0-3-0"><b>0.3.0</b><small data-t>26 nov</small></a>
           </li>
           <li class="done">
-            <a href="#v0-4-0"><b>0.4.0</b><small>28 nov</small></a>
+            <a href="#v0-4-0"><b>0.4.0</b><small data-t>28 nov</small></a>
           </li>
           <li class="done">
-            <a href="#v0-5-0"><b>0.5.0</b><small>1 dec</small></a>
+            <a href="#v0-5-0"><b>0.5.0</b><small data-t>1 dec</small></a>
           </li>
           <li class="done">
-            <a href="#v0-6-0"><b>0.6.0</b><small>7 dec</small></a>
+            <a href="#v0-6-0"><b>0.6.0</b><small data-t>7 dec</small></a>
+          </li>
+          <li class="done">
+            <a href="#v0-7-0"><b>0.7.0</b><small data-t>12 dec</small></a>
           </li>
           <li class="done current">
-            <a href="#v0-7-0"><b>0.7.0</b><small>12 dec</small></a>
+            <a href="#v0-8-0"><b>0.8.0</b><small data-t>13 dec</small></a>
           </li>
           <li class="next">
-            <a href="#sprint-0-8"><b>0.8</b><small>planerad</small></a>
+            <a href="#sprint-0-9"><b>0.9</b><small data-t>planerad</small></a>
           </li>
         </ol>
       </section>
 
       <section id="versioner" class="n-block">
-        <p class="eyebrow">Del 1</p>
-        <h2>Nyheter per version</h2>
+        <p data-t class="eyebrow">Del 1</p>
+        <h2 data-t>Nyheter per version</h2>
 
-        <article id="v0-7-0" class="n-release latest">
+        <article id="v0-8-0" class="n-release latest">
           <header>
-            <h3><span data-name>Skare</span> 0.7.0</h3>
-            <time datetime="2026-12-12">12 december 2026</time>
-            <span class="n-tag">Senaste</span>
+            <h3><span data-name>Skare</span> 0.8.0</h3>
+            <time data-t datetime="2026-12-13">13 december 2026</time>
+            <span data-t class="n-tag">Senaste</span>
           </header>
-          <p class="n-lead">Banorna är komponerade, och världen syns som en helhet.</p>
+          <p data-t class="n-lead">
+            Spåret leder vidare från värld till värld, och du ser vad motståndet gjorde.
+          </p>
           <div class="n-groups">
             <div>
-              <h4>Banorna</h4>
+              <h4 data-t>Banorna</h4>
               <ul>
-                <li>
-                  Granskogens kärna är gjord scen för scen: timmertrave, jakttorn, vindfälle,
-                  eldkorg och en vätskestation där rådjuren står vid kanten.
+                <li data-t>
+                  Fyra banor går över skarvarna, till exempel från Mora vidare in i Granskogen. Du
+                  hittar dem i en egen grupp i banväljaren.
                 </li>
-                <li>En björn på Björnbackens krön.</li>
-                <li>Trollskogsrundan och Björndalsslingan med Jättedösen på åsen.</li>
-                <li>
-                  Stenar, tuvor, björksly och bänkar tätt intill spåret, så att förgrunden aldrig är
-                  tom.
+                <li data-t>
+                  Efter banans mål växlar vägen, så du kommer inte till samma slinga igen. Välj
+                  Växla, Framåt eller Baklänges i banväljaren.
+                </li>
+                <li data-t>Vändningen i slutet av en bana är en sväng.</li>
+                <li data-t>
+                  Höjdprofilen överst följer med efter målet: en bit av det som kommer och det du
+                  har åkt.
+                </li>
+                <li data-t>Skyltar och portaler fungerar åt båda hållen.</li>
+                <li data-t>Världskartan har inga mörka hörn och är skarp när du zoomar in.</li>
+              </ul>
+            </div>
+            <div>
+              <h4 data-t>Motståndet</h4>
+              <ul>
+                <li data-t>
+                  Dragfaktorn sparas för varje intervall, så att du kan byta spjäll mellan dem.
+                </li>
+                <li data-t>
+                  Du ser den vid varje intervall i historiken, analysen och summeringen, och på
+                  intervallkortet och i texten på Strava.
+                </li>
+                <li data-t>
+                  Intervallkorten är förvalda när du laddar upp till Strava, och texten slutar med
+                  en länk till Skare.
                 </li>
               </ul>
             </div>
             <div>
-              <h4>En värld</h4>
+              <h4 data-t>Ghosterna och portalen</h4>
               <ul>
-                <li>
-                  Banväljaren visar hela världen: Granskogen, fjället, Mora, Stockholm och
-                  Trollhättan.
+                <li data-t>
+                  Två ghosts åker med: din bästa tid och passets mål. De har var sin nyans av blått
+                  och en liten markering ovanför huvudet.
                 </li>
-                <li>Stockholm och Trollhättan syns på avstånd redan från Granskogen.</li>
-                <li>
-                  Månskogen: Trollskogen har eget ljus med silverblå snö, måne och lysande svampar.
+                <li data-t>
+                  Portalen vid blockbytet syns på avstånd och firar med åskådare, bloss och
+                  fyrverkerier.
                 </li>
               </ul>
             </div>
             <div>
-              <h4>Åkaren och publiken</h4>
+              <h4 data-t>Åkaren</h4>
               <ul>
-                <li>
-                  Ny åkare med garderob: välj tjej eller kille i Profil och klä dig i tävlingsjacka,
-                  tights och pannband.
+                <li data-t>
+                  Utseende i Profil: färg på jacka, tights, mössa, vantar, skidor och stavar, med
+                  åkaren bredvid så att varje val syns direkt.
                 </li>
-                <li>Stakrörelsen är slipad, med armbågen nedåt-bakåt i drivet.</li>
-                <li>Nya åskådare som vänder sig efter dig och hejar.</li>
+                <li data-t>Nya plagg: väst, buff och solglasögon.</li>
               </ul>
             </div>
             <div>
-              <h4>Passen</h4>
+              <h4 data-t>Passen</h4>
               <ul>
-                <li>En portal vid varje blockbyte och en stor nedräkning 3, 2, 1 före "Kör!".</li>
-                <li>Åkturen fortsätter efter passet och efter banans mål.</li>
-                <li>30 nya pass, 77 i biblioteket, med serier som föreslår nästa steg.</li>
-                <li>
-                  Ange spjället efter passet. Med SkiErgen ansluten läses draglfaktorn och Skare
+                <li data-t>
+                  Korta intervaller syns som en sammanhållen serie i stapelprofilen, och långa namn
+                  bryts där det passar.
+                </li>
+                <li data-t>
+                  De 30 nya passen är åkta igenom och rättade. Summeringen föreslår nästa pass i
+                  serien.
+                </li>
+                <li data-t>
+                  Ange spjället efter passet. Med SkiErgen ansluten läses dragfaktorn och Skare
                   föreslår ett spjäll (experimentellt).
                 </li>
               </ul>
             </div>
             <div>
-              <h4>Dina data och Strava</h4>
+              <h4 data-t>Svenska och engelska</h4>
               <ul>
-                <li>Synka dina pass mellan datorer, med en guide i Profil.</li>
-                <li>Ladda upp till Strava med en knapp direkt efter passet (experimentellt).</li>
+                <li data-t>
+                  Hela appen finns på svenska och engelska: åkturen, HUD:en, summeringen, historiken
+                  och Profil. Bara platsnamnen står kvar.
+                </li>
+                <li data-t>
+                  En ny profil följer datorns språk, och du byter med flaggorna i Profil. Alla 77
+                  pass har engelska texter, och hemsidan finns på engelska.
+                </li>
               </ul>
             </div>
             <div>
-              <h4>Snabbare</h4>
+              <h4 data-t>Dina data</h4>
               <ul>
-                <li>En laddvy med verklig framdrift, och färre hack medan du åker.</li>
-                <li>Träd och föremål tonas över i stället för att hoppa mellan detaljnivåer.</li>
+                <li data-t>
+                  Statusen "Simulerad åkare" på hemskärmen ansluter SkiErgen med ett klick.
+                </li>
+                <li data-t>
+                  Webbappen ber webbläsaren behålla dina pass, så att Safari inte rensar historiken.
+                  Läget syns i Profil.
+                </li>
               </ul>
             </div>
           </div>
         </article>
 
+        <details id="v0-7-0" class="n-release">
+          <summary>
+            <h3><span data-name>Skare</span> 0.7.0</h3>
+            <time data-t datetime="2026-12-12">12 december 2026</time>
+            <span data-t class="n-sum">Banorna är komponerade</span>
+          </summary>
+          <ul class="n-list">
+            <li data-t>
+              Granskogens kärna är gjord scen för scen: timmertrave, jakttorn, vindfälle, eldkorg
+              och en vätskestation där rådjuren står vid kanten.
+            </li>
+            <li data-t>En björn på Björnbackens krön.</li>
+            <li data-t>Trollskogsrundan och Björndalsslingan med Jättedösen på åsen.</li>
+            <li data-t>
+              Banväljaren visar hela världen: Granskogen, fjället, Mora, Stockholm och Trollhättan.
+            </li>
+            <li data-t>
+              Månskogen: Trollskogen har eget ljus med silverblå snö, måne och lysande svampar.
+            </li>
+            <li data-t>
+              Ny åkare med garderob: välj tjej eller kille i Profil och klä dig i tävlingsjacka,
+              tights och pannband.
+            </li>
+            <li data-t>Nya åskådare som vänder sig efter dig och hejar.</li>
+            <li data-t>
+              En portal vid varje blockbyte och en stor nedräkning 3, 2, 1 före "Kör!".
+            </li>
+            <li data-t>30 nya pass, 77 i biblioteket, med serier som föreslår nästa steg.</li>
+            <li data-t>Synka dina pass mellan datorer, med en guide i Profil.</li>
+            <li data-t>Ladda upp till Strava med en knapp direkt efter passet (experimentellt).</li>
+          </ul>
+        </details>
+
         <details id="v0-6-0" class="n-release">
           <summary>
             <h3><span data-name>Skare</span> 0.6.0</h3>
-            <time datetime="2026-12-07">7 december 2026</time>
-            <span class="n-sum">Världarna hänger ihop</span>
+            <time data-t datetime="2026-12-07">7 december 2026</time>
+            <span data-t class="n-sum">Världarna hänger ihop</span>
           </summary>
           <ul class="n-list">
-            <li>
+            <li data-t>
               Från Granskogen åker du vidare till Stockholm och Trollhättan längs egna leder, utan
               laddvy.
             </li>
-            <li>Vid förgreningarna väljer du väg på ett kort.</li>
-            <li>Trollhättan: Björndalen med Skidstugan, Trollskogen och en ledbro över isen.</li>
-            <li>En ny tecknad åkare med en egen stakrörelse, och Koda vid Fälten.</li>
-            <li>
+            <li data-t>Vid förgreningarna väljer du väg på ett kort.</li>
+            <li data-t>
+              Trollhättan: Björndalen med Skidstugan, Trollskogen och en ledbro över isen.
+            </li>
+            <li data-t>En ny tecknad åkare med en egen stakrörelse, och Koda vid Fälten.</li>
+            <li data-t>
               Det närmaste byggs först och resten medan du åker, så du kommer i spåret snabbare.
             </li>
-            <li>Kör Skare direkt i webbläsaren, och installera den som app i Chrome och Edge.</li>
+            <li data-t>
+              Kör Skare direkt i webbläsaren, och installera den som app i Chrome och Edge.
+            </li>
           </ul>
         </details>
 
         <details id="v0-5-0" class="n-release">
           <summary>
             <h3><span data-name>Skare</span> 0.5.0</h3>
-            <time datetime="2026-12-01">1 december 2026</time>
-            <span class="n-sum">En ny vinterstil</span>
+            <time data-t datetime="2026-12-01">1 december 2026</time>
+            <span data-t class="n-sum">En ny vinterstil</span>
           </summary>
           <ul class="n-list">
-            <li>Starkt vinterljus, blå skuggsnö och täta granskogar med snö på grenarna.</li>
-            <li>
+            <li data-t>Starkt vinterljus, blå skuggsnö och täta granskogar med snö på grenarna.</li>
+            <li data-t>
               Stadion med arenabyggnader, tidtagartavla, vallabod och ny start- och målportal.
             </li>
-            <li>Serpentinerna med granar i grupper och fler åkare i backarna.</li>
-            <li>Mora med tjocka snötak, isfiske och renar på isen.</li>
-            <li>Storkyrkan och Börshuset i Stockholm, och lyktor längs spåren i Granskogen.</li>
-            <li>Rundare åskådare som hejar i grupper, och alla åkare stakar hela tiden.</li>
-            <li>Menyerna svarar direkt medan 3D-världen vilar.</li>
+            <li data-t>Serpentinerna med granar i grupper och fler åkare i backarna.</li>
+            <li data-t>Mora med tjocka snötak, isfiske och renar på isen.</li>
+            <li data-t>
+              Storkyrkan och Börshuset i Stockholm, och lyktor längs spåren i Granskogen.
+            </li>
+            <li data-t>Rundare åskådare som hejar i grupper, och alla åkare stakar hela tiden.</li>
+            <li data-t>Menyerna svarar direkt medan 3D-världen vilar.</li>
           </ul>
         </details>
 
         <details id="v0-4-0" class="n-release">
           <summary>
             <h3><span data-name>Skare</span> 0.4.0</h3>
-            <time datetime="2026-11-28">28 november 2026</time>
-            <span class="n-sum">Snabbare och finare</span>
+            <time data-t datetime="2026-11-28">28 november 2026</time>
+            <span data-t class="n-sum">Snabbare och finare</span>
           </summary>
           <ul class="n-list">
-            <li>Menyerna svarar direkt, och du byter bana utan att appen startar om.</li>
-            <li>Grafiknivån väljs automatiskt, och upplösningen följer datorn.</li>
-            <li>Passbiblioteket efter längd, med taggar, filter och tre nya pass över en timme.</li>
-            <li>Tolv nya banor i Granskogen, och en banväljare med tid, lista och karta.</li>
-            <li>Åkturen fortsätter förbi målet, och svängarna i korsningarna är mjukare.</li>
-            <li>Nytt ljus, och åkare, djur och händelser som är olika varje gång.</li>
-            <li>Avsluta, exportera och ladda upp till Strava på ett ställe.</li>
+            <li data-t>Menyerna svarar direkt, och du byter bana utan att appen startar om.</li>
+            <li data-t>Grafiknivån väljs automatiskt, och upplösningen följer datorn.</li>
+            <li data-t>
+              Passbiblioteket efter längd, med taggar, filter och tre nya pass över en timme.
+            </li>
+            <li data-t>Tolv nya banor i Granskogen, och en banväljare med tid, lista och karta.</li>
+            <li data-t>Åkturen fortsätter förbi målet, och svängarna i korsningarna är mjukare.</li>
+            <li data-t>Nytt ljus, och åkare, djur och händelser som är olika varje gång.</li>
+            <li data-t>Avsluta, exportera och ladda upp till Strava på ett ställe.</li>
           </ul>
         </details>
 
         <details id="v0-3-0" class="n-release">
           <summary>
             <h3><span data-name>Skare</span> 0.3.0</h3>
-            <time datetime="2026-11-26">26 november 2026</time>
-            <span class="n-sum">Analysen i centrum</span>
+            <time data-t datetime="2026-11-26">26 november 2026</time>
+            <span data-t class="n-sum">Analysen i centrum</span>
           </summary>
           <ul class="n-list">
-            <li>
+            <li data-t>
               Översikten är den nya startytan: formen, FTP, senaste passet och veckan på en gång.
             </li>
-            <li>
+            <li data-t>
               Passanalys med graf, intervaller och jämförelse med förra gången, även i fria åkturer.
             </li>
-            <li>Insikter i klartext: personbästa, ändrad kritisk effekt och förslag på ny FTP.</li>
-            <li>Bilder från passet att dela, och bilder ur världen från start, krön och mål.</li>
-            <li>Vägval vid varvslut och förgreningar i Granskogen.</li>
-            <li>Intervall-ghosten: tävla mot samma intervall förra gången.</li>
-            <li>Flera användare, var och en med egen historik och egen FTP.</li>
-            <li>Säkerhetskopia till en mapp du väljer, och export som FIT.</li>
-            <li>Backarna syns och farten känns: kameran följer lutningen och snön yr i utför.</li>
-            <li>Butiker, skyltfönster och julmarknad på gatorna i Stockholm och Mora.</li>
+            <li data-t>
+              Insikter i klartext: personbästa, ändrad kritisk effekt och förslag på ny FTP.
+            </li>
+            <li data-t>
+              Bilder från passet att dela, och bilder ur världen från start, krön och mål.
+            </li>
+            <li data-t>Vägval vid varvslut och förgreningar i Granskogen.</li>
+            <li data-t>Intervall-ghosten: tävla mot samma intervall förra gången.</li>
+            <li data-t>Flera användare, var och en med egen historik och egen FTP.</li>
+            <li data-t>Säkerhetskopia till en mapp du väljer, och export som FIT.</li>
+            <li data-t>
+              Backarna syns och farten känns: kameran följer lutningen och snön yr i utför.
+            </li>
+            <li data-t>Butiker, skyltfönster och julmarknad på gatorna i Stockholm och Mora.</li>
           </ul>
         </details>
 
         <details id="v0-2-0" class="n-release">
           <summary>
             <h3><span data-name>Skare</span> 0.2.0</h3>
-            <time datetime="2026-11-25">25 november 2026</time>
-            <span class="n-sum">Första versionen att ladda ned</span>
+            <time data-t datetime="2026-11-25">25 november 2026</time>
+            <span data-t class="n-sum">Första versionen att ladda ned</span>
           </summary>
           <ul class="n-list">
-            <li>Nytt namn och ny ikon. Historiken och inställningarna följer med.</li>
-            <li>
+            <li data-t>Nytt namn och ny ikon. Historiken och inställningarna följer med.</li>
+            <li data-t>
               Träna i annan app: SkiErgen blir en effektmätare över Bluetooth, och passet sparas
               ändå hos dig.
             </li>
-            <li>
+            <li data-t>
               Stockholm: Gamla stan-sprinten, 2,3 km i vinterkväll från gränderna ut på isen under
               broarna.
             </li>
-            <li>Mer liv runt spåret: släplift, pimplare, hundpulka, en älg, kråkor och publik.</li>
-            <li>Markera ögonblicket: tryck O för att spara platsen och en bild.</li>
-            <li>Finare byggnader, broar, djur och skidanläggning.</li>
+            <li data-t>
+              Mer liv runt spåret: släplift, pimplare, hundpulka, en älg, kråkor och publik.
+            </li>
+            <li data-t>Markera ögonblicket: tryck O för att spara platsen och en bild.</li>
+            <li data-t>Finare byggnader, broar, djur och skidanläggning.</li>
           </ul>
         </details>
       </section>
 
       <section id="pa-gang" class="n-block">
-        <p class="eyebrow">Del 2</p>
-        <h2>På gång</h2>
-        <p class="lead">Det här arbetar vi på, sprint för sprint. Ordningen kan ändras.</p>
+        <p data-t class="eyebrow">Del 2</p>
+        <h2 data-t>På gång</h2>
+        <p data-t class="lead">Det här arbetar vi på, sprint för sprint. Ordningen kan ändras.</p>
         <div class="n-sprints">
-          <article id="sprint-0-8" class="n-sprint next">
-            <p class="n-status"><span class="dot" aria-hidden="true"></span>Planerad</p>
-            <h3>Sprint 0.8 · <em>Fler vägar</em></h3>
-            <p>Mer variation i varje åktur, och mer av det du gör syns efteråt.</p>
+          <article id="sprint-0-9" class="n-sprint next">
+            <p data-t class="n-status"><span class="dot" aria-hidden="true"></span>Planerad</p>
+            <h3 data-t>Sprint 0.9 · <em>Planeras</em></h3>
+            <p data-t>Det här ligger på listan, men inget är beslutat.</p>
             <ul>
-              <li>Banor som går genom flera världar, och vägen växlar efter målet.</li>
-              <li>Dela pass med andra via en länk.</li>
-              <li>Svenska och engelska i appen och på sidan.</li>
-              <li>Motståndet per intervall i analysen och på Strava.</li>
+              <li data-t>Ljus längs takraderna i Stockholm.</li>
+              <li data-t>En högre grafiknivå för skrivbordsappen.</li>
+            </ul>
+          </article>
+          <article id="senare" class="n-sprint">
+            <p data-t class="n-status"><span class="dot" aria-hidden="true"></span>Senare</p>
+            <h3 data-t>Efter 0.8</h3>
+            <ul>
+              <li data-t>
+                Varje intervall blir ett eget lopp: dina tio bästa försök startar bredvid dig.
+              </li>
+              <li data-t>Livepass med instruktioner i backarna.</li>
             </ul>
           </article>
         </div>
-        <p class="aside n-note">
+        <p data-t class="aside n-note">
           Vi lovar inga datum. Vill du ha den senaste versionen finns den alltid under
           <a href="index.html#ladda-ned">Ladda ned</a>.
         </p>
       </section>
     </main>
     <footer>
-      <span
+      <span data-t
         ><span data-name>Skare</span> · alltid gratis · Concept2, SkiErg och Strava tillhör sina
         ägare</span
-      ><a href="index.html">Till startsidan</a>
+      ><a data-t href="index.html">Till startsidan</a>
     </footer>
   </body>
 </html>
