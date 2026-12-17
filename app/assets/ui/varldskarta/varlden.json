@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "inputHash": "9380bc53",
+  "inputHash": "5834eba3",
   "cellM": 16,
   "minX": -6064,
   "minZ": -3712,
@@ -43,5 +43,5 @@
       }
     }
   ],
-  "buildings": 6398
+  "buildings": 6387
 }
