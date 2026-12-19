@@ -31,18 +31,18 @@
     <script>
       // Stängd banderoll döljs före första målningen (valet sparas av site.js).
       try {
-        if (localStorage.getItem('staka-site-banner') === 'alpha-v1')
+        if (localStorage.getItem('staka-site-banner') === 'beta-v1')
           document.documentElement.classList.add('banner-closed');
       } catch {}
     </script>
-    <script type="module" crossorigin src="./assets/site-C_1RuPe1.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/site-B38cCz8p.css">
+    <script type="module" crossorigin src="./assets/site-BdXIv5af.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/site-DKYMeV8v.css">
   </head>
   <body class="draft-a news">
     <div class="banner" data-banner role="note" aria-label="Om versionen">
       <p data-t>
-        <strong><span data-name>Skare</span> är i tidig alpha</strong> och ändras snabbt. Källkoden
-        släpps under MIT när vi når version 1, så att kodbasen hunnit bli stabil.
+        <strong><span data-name>Skare</span> är i första beta.</strong> Allt går att använda, men en
+        del kan ändras före 1.0. <a href="index.html#beta">Vad det betyder</a>
       </p>
       <button type="button" class="banner-close" data-banner-close aria-label="Stäng meddelandet">
         ×
@@ -100,11 +100,11 @@
           <li class="done">
             <a href="#v0-8-0"><b>0.8.0</b><small data-t>13 dec</small></a>
           </li>
-          <li class="done current">
+          <li class="done">
             <a href="#v0-9-0"><b>0.9.0</b><small data-t>17 dec</small></a>
           </li>
-          <li class="next">
-            <a href="#sprint-1-0"><b>1.0</b><small data-t>planerad</small></a>
+          <li class="done current">
+            <a href="#v1-0-0-beta-1"><b>1.0 beta</b><small data-t>19 dec</small></a>
           </li>
         </ol>
       </section>
@@ -113,52 +113,43 @@
         <p data-t class="eyebrow">Del 1</p>
         <h2 data-t>Nyheter per version</h2>
 
-        <article id="v0-9-0" class="n-release latest">
+        <article id="v1-0-0-beta-1" class="n-release latest">
           <header>
-            <h3><span data-name>Skare</span> 0.9.0</h3>
-            <time data-t datetime="2026-12-17">17 december 2026</time>
+            <h3><span data-name>Skare</span> 1.0.0-beta.1</h3>
+            <time data-t datetime="2026-12-19">19 december 2026</time>
             <span data-t class="n-tag">Senaste</span>
           </header>
           <p data-t class="n-lead">
-            Söder har fått klippor och kajer, och analysen visar vart formen är på väg.
+            Första betan: allt går att använda, och dina pass följer med framåt.
           </p>
           <div class="n-groups">
             <div>
-              <h4 data-t>Stockholm</h4>
+              <h4 data-t>Snabbare mellan åkturerna</h4>
               <ul>
                 <li data-t>
-                  Söderleden mot Stockholm, med ledstenar, stenmurar, rösen och karttavlor.
+                  Hem, pass, historik och profil öppnas direkt. Världen laddas först när du trycker
+                  på Åk.
                 </li>
-                <li data-t>Slussen med klipptrappor, kajtrappor och Söders berg längs isen.</li>
-                <li data-t>
-                  Husen vid spåret genom Gamla stan är färdiga, med detaljer på nära håll.
-                </li>
-                <li data-t>Sjöbodar, båthus, ekor och kummel längs Stockholmsleden.</li>
+                <li data-t>Nedräkningen börjar när världen är redo, aldrig ovanpå laddvyn.</li>
+                <li data-t>Efter summeringen är du tillbaka på hem utan att vänta.</li>
+                <li data-t>Pilarna och Enter når allt, också panelen Utrustning.</li>
               </ul>
             </div>
             <div>
-              <h4 data-t>Banorna</h4>
+              <h4 data-t>Världen</h4>
               <ul>
                 <li data-t>
-                  Banorna går genom flera världar, hit och dit, med vägval över skarvarna.
+                  Stockholmsleden går ut i skärgården, över isen och förbi kalkugnen, kumlen, båken
+                  och fyrlyktan. Ejdrarna simmar i vaken vid bastun.
                 </li>
                 <li data-t>
-                  Banväljaren sorterar banorna efter längd och känsla. Några korta slingor per värld
-                  finns kvar för uppvärmning.
-                </li>
-              </ul>
-            </div>
-            <div>
-              <h4 data-t>Din form</h4>
-              <ul>
-                <li data-t>Kraftkurvan per period, med 5, 10 och 20 minuter över tid.</li>
-                <li data-t>
-                  Kritisk effekt räknas om efter varje pass där underlaget räcker, och Skare säger
-                  varför när det inte räcker.
+                  Världskartan är målad som en helhet, med elva landmärken på sina riktiga platser.
                 </li>
                 <li data-t>
-                  Prognoser från 500 m till 10 km, och din tröskel som ett wattintervall bredvid din
-                  FTP.
+                  Kartan i banväljaren är ett vinterlandskap med snötyngd skog och låg vintersol.
+                </li>
+                <li data-t>
+                  Grafiken anpassar sig efter din dator och mäter aldrig om mitt i en åktur.
                 </li>
               </ul>
             </div>
@@ -166,18 +157,91 @@
               <h4 data-t>Passen</h4>
               <ul>
                 <li data-t>
-                  Porten kommer vid varje block, och motståndet syns som SkiErgens spjällnivå i
-                  HUD:en, analysen och på Strava.
+                  Alla 85 pass pratar med dig under åkturen: hur passet är upplagt, pepp, tekniktips
+                  och skidhistoria. Du stänger av dem i Profil.
                 </li>
                 <li data-t>
-                  En mening efter passet om varför intervallerna föll och hur pulsen svarade.
+                  Serierna har en egen flik. Följ serien gör nästa steg till dagens pass, och tre
+                  nya serier väntar.
                 </li>
-                <li data-t>Åtta nya långa intervallpass, på svenska och engelska.</li>
-                <li data-t>Appen passar i små och stående fönster.</li>
+              </ul>
+            </div>
+            <div>
+              <h4 data-t>Kroppen och utrustningen</h4>
+              <ul>
+                <li data-t>
+                  Skriv in din vikt i Profil, så visas W/kg. Vikten påverkar farten som i
+                  verkligheten, mest i backarna.
+                </li>
+                <li data-t>
+                  Cykla i Skare med en trainer eller effektmätare: åkaren stakar i takt med din
+                  kadens.
+                </li>
+                <li data-t>
+                  På cykeln visas watten som ett snitt över 3 sekunder, och passet pausar när du
+                  slutar trampa. Cykelpassen går till Strava som virtuell cykeltur.
+                </li>
+                <li data-t>
+                  Varje sport har sin egen FTP och kraftkurva, och Översikt och Statistik visar en
+                  sport i taget.
+                </li>
+              </ul>
+            </div>
+            <div>
+              <h4 data-t>Betan</h4>
+              <ul>
+                <li data-t>
+                  Allt i appen går att använda, och passen du sparar följer med när du uppdaterar.
+                  Utseendet, banorna och var saker ligger kan ändras före 1.0.
+                </li>
+                <li data-t>
+                  Hittar du ett fel, skriv ett
+                  <a href="https://github.com/trja0002/staka-releases/issues">ärende på GitHub</a>
+                  med vad du gjorde, vad som hände och versionen. Den står i appen under Profil.
+                </li>
               </ul>
             </div>
           </div>
         </article>
+
+        <details id="v0-9-0" class="n-release">
+          <summary>
+            <h3><span data-name>Skare</span> 0.9.0</h3>
+            <time data-t datetime="2026-12-17">17 december 2026</time>
+            <span data-t class="n-sum">Söder, Slussen och din form över tid</span>
+          </summary>
+          <ul class="n-list">
+            <li data-t>
+              Söderleden mot Stockholm, med ledstenar, stenmurar, rösen och karttavlor.
+            </li>
+            <li data-t>Slussen med klipptrappor, kajtrappor och Söders berg längs isen.</li>
+            <li data-t>Husen vid spåret genom Gamla stan är färdiga, med detaljer på nära håll.</li>
+            <li data-t>Sjöbodar, båthus, ekor och kummel längs Stockholmsleden.</li>
+            <li data-t>Banorna går genom flera världar, hit och dit, med vägval över skarvarna.</li>
+            <li data-t>
+              Banväljaren sorterar banorna efter längd och känsla. Några korta slingor per värld
+              finns kvar för uppvärmning.
+            </li>
+            <li data-t>Kraftkurvan per period, med 5, 10 och 20 minuter över tid.</li>
+            <li data-t>
+              Kritisk effekt räknas om efter varje pass där underlaget räcker, och Skare säger
+              varför när det inte räcker.
+            </li>
+            <li data-t>
+              Prognoser från 500 m till 10 km, och din tröskel som ett wattintervall bredvid din
+              FTP.
+            </li>
+            <li data-t>
+              Porten kommer vid varje block, och motståndet syns som SkiErgens spjällnivå i HUD:en,
+              analysen och på Strava.
+            </li>
+            <li data-t>
+              En mening efter passet om varför intervallerna föll och hur pulsen svarade.
+            </li>
+            <li data-t>Åtta nya långa intervallpass, på svenska och engelska.</li>
+            <li data-t>Appen passar i små och stående fönster.</li>
+          </ul>
+        </details>
 
         <details id="v0-8-0" class="n-release">
           <summary>
@@ -412,16 +476,7 @@
         <h2 data-t>På gång</h2>
         <p data-t class="lead">Det här arbetar vi på, sprint för sprint. Ordningen kan ändras.</p>
         <div class="n-sprints">
-          <article id="sprint-1-0" class="n-sprint next">
-            <p data-t class="n-status"><span class="dot" aria-hidden="true"></span>Planerad</p>
-            <h3 data-t>Sprint 1.0 · <em>Planeras</em></h3>
-            <p data-t>Det här ligger på listan, men inget är beslutat.</p>
-            <ul>
-              <li data-t>Första betan.</li>
-              <li data-t>Grafik som anpassar sig efter din dator.</li>
-              <li data-t>En ny led i skärgården.</li>
-            </ul>
-          </article>
+          <!-- Nästa sprint läggs in här vid releasen (1.0-nyheten.md, beslut 3). -->
           <article id="senare" class="n-sprint">
             <p data-t class="n-status"><span class="dot" aria-hidden="true"></span>Senare</p>
             <h3 data-t>Efter 1.0</h3>
@@ -441,8 +496,8 @@
     </main>
     <footer>
       <span data-t
-        ><span data-name>Skare</span> · alltid gratis · Concept2, SkiErg och Strava tillhör sina
-        ägare</span
+        ><span data-name>Skare</span> · första beta · alltid gratis · Concept2, SkiErg och Strava
+        tillhör sina ägare</span
       ><a data-t href="index.html">Till startsidan</a>
     </footer>
   </body>

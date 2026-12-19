@@ -31,16 +31,16 @@
     <script>
       // Stängd banderoll döljs före första målningen (valet sparas av site.js).
       try {
-        if (localStorage.getItem('staka-site-banner') === 'alpha-v1')
+        if (localStorage.getItem('staka-site-banner') === 'beta-v1')
           document.documentElement.classList.add('banner-closed');
       } catch {}
     </script>
-    <script type="module" crossorigin src="../assets/site-C_1RuPe1.js"></script>
-    <link rel="stylesheet" crossorigin href="../assets/site-B38cCz8p.css">
+    <script type="module" crossorigin src="../assets/site-BdXIv5af.js"></script>
+    <link rel="stylesheet" crossorigin href="../assets/site-DKYMeV8v.css">
   </head>
   <body class="draft-a news">
     <div class="banner" data-banner role="note" aria-label="About this version">
-      <p><strong><span data-name>Skare</span> is in early alpha</strong> and changes fast. The source code will be released under MIT when we reach version 1, once the codebase has settled.</p>
+      <p><strong><span data-name>Skare</span> is in its first beta.</strong> Everything works, but some things may change before 1.0. <a href="index.html#beta">What that means</a></p>
       <button type="button" class="banner-close" data-banner-close aria-label="Close the message">
         ×
       </button>
@@ -86,11 +86,11 @@
           <li class="done">
             <a href="#v0-8-0"><b>0.8.0</b><small>13 Dec</small></a>
           </li>
-          <li class="done current">
+          <li class="done">
             <a href="#v0-9-0"><b>0.9.0</b><small>17 Dec</small></a>
           </li>
-          <li class="next">
-            <a href="#sprint-1-0"><b>1.0</b><small>planned</small></a>
+          <li class="done current">
+            <a href="#v1-0-0-beta-1"><b>1.0 beta</b><small>19 Dec</small></a>
           </li>
         </ol>
       </section>
@@ -99,49 +99,80 @@
         <p class="eyebrow">Part 1</p>
         <h2>News by version</h2>
 
-        <article id="v0-9-0" class="n-release latest">
+        <article id="v1-0-0-beta-1" class="n-release latest">
           <header>
-            <h3><span data-name>Skare</span> 0.9.0</h3>
-            <time datetime="2026-12-17">17 December 2026</time>
+            <h3><span data-name>Skare</span> 1.0.0-beta.1</h3>
+            <time datetime="2026-12-19">19 December 2026</time>
             <span class="n-tag">Latest</span>
           </header>
-          <p class="n-lead">Södermalm has its cliffs and quays, and the analysis shows where your form is heading.</p>
+          <p class="n-lead">The first beta: everything works, and your workouts come with you.</p>
           <div class="n-groups">
             <div>
-              <h4>Stockholm</h4>
+              <h4>Quicker between rides</h4>
               <ul>
-                <li>Söderleden towards Stockholm, with waymark stones, stone walls, cairns and map boards.</li>
-                <li>Slussen, with cliff stairs, quay stairs and the rock of Södermalm along the ice.</li>
-                <li>The houses along the trail through Gamla stan are finished, with detail up close.</li>
-                <li>Fishing huts, boathouses, rowing boats and cairns along the Stockholm trail.</li>
+                <li>Home, workouts, history and profile open straight away. The world loads only when you press Ride.</li>
+                <li>The countdown starts once the world is ready, never on top of the loading screen.</li>
+                <li>After the summary you're back home without waiting.</li>
+                <li>The arrow keys and Enter reach everything, including the Equipment panel.</li>
               </ul>
             </div>
             <div>
-              <h4>The trails</h4>
+              <h4>The world</h4>
               <ul>
-                <li>Trails run through several worlds, out and back, with route choices across the seams.</li>
-                <li>The trail picker sorts the trails by length and feel. A few short loops per world remain for warming up.</li>
-              </ul>
-            </div>
-            <div>
-              <h4>Your form</h4>
-              <ul>
-                <li>The power curve per period, with 5, 10 and 20 minutes over time.</li>
-                <li>Critical power is recalculated after every workout with enough data, and Skare tells you why when there is not.</li>
-                <li>Predictions from 500 m to 10 km, and your threshold as a watt range next to your FTP.</li>
+                <li>The Stockholm trail heads out into the archipelago, across the ice and past the lime kiln, the cairns, the beacon and the lighthouse. Eiders swim in the hole in the ice by the sauna.</li>
+                <li>The world map is painted as one whole, with eleven landmarks in their real places.</li>
+                <li>The map in the trail picker is a winter landscape with snow-laden forest and a low winter sun.</li>
+                <li>The graphics adapt to your computer and never re-measure in the middle of a ride.</li>
               </ul>
             </div>
             <div>
               <h4>Workouts</h4>
               <ul>
-                <li>The gate arrives at every block, and resistance shows as the SkiErg's damper setting in the HUD, the analysis and on Strava.</li>
-                <li>One sentence after the workout about why the intervals went the way they did and how your heart rate responded.</li>
-                <li>Eight new long interval workouts, in Swedish and English.</li>
-                <li>The app fits small and portrait windows.</li>
+                <li>All 85 workouts talk to you as you ski: how the session is built, encouragement, technique tips and ski history. You can turn them off in Profile.</li>
+                <li>Series have their own tab. Follow the series makes the next step today's workout, and three new series are waiting.</li>
+              </ul>
+            </div>
+            <div>
+              <h4>Body and equipment</h4>
+              <ul>
+                <li>Enter your weight in Profile to see W/kg. Weight affects your speed as it would on snow, mostly on the hills.</li>
+                <li>Ride a bike in Skare with a trainer or power meter: the skier poles in time with your cadence.</li>
+                <li>On the bike, watts are shown as a 3-second average, and the workout pauses when you stop pedalling. Bike workouts go to Strava as virtual rides.</li>
+                <li>Each sport has its own FTP and power curve, and Overview and Statistics show one sport at a time.</li>
+              </ul>
+            </div>
+            <div>
+              <h4>The beta</h4>
+              <ul>
+                <li>Everything in the app works, and the workouts you save come with you when you update. The look, the trails and where things are may change before 1.0.</li>
+                <li>If you find a bug, open an <a href="https://github.com/trja0002/staka-releases/issues">issue on GitHub</a> with what you did, what happened and the version. You will find it in the app under Profile.</li>
               </ul>
             </div>
           </div>
         </article>
+
+        <details id="v0-9-0" class="n-release">
+          <summary>
+            <h3><span data-name>Skare</span> 0.9.0</h3>
+            <time datetime="2026-12-17">17 December 2026</time>
+            <span class="n-sum">Södermalm, Slussen and your form over time</span>
+          </summary>
+          <ul class="n-list">
+            <li>Söderleden towards Stockholm, with waymark stones, stone walls, cairns and map boards.</li>
+            <li>Slussen, with cliff stairs, quay stairs and the rock of Södermalm along the ice.</li>
+            <li>The houses along the trail through Gamla stan are finished, with detail up close.</li>
+            <li>Fishing huts, boathouses, rowing boats and cairns along the Stockholm trail.</li>
+            <li>Trails run through several worlds, out and back, with route choices across the seams.</li>
+            <li>The trail picker sorts the trails by length and feel. A few short loops per world remain for warming up.</li>
+            <li>The power curve per period, with 5, 10 and 20 minutes over time.</li>
+            <li>Critical power is recalculated after every workout with enough data, and Skare tells you why when there is not.</li>
+            <li>Predictions from 500 m to 10 km, and your threshold as a watt range next to your FTP.</li>
+            <li>The gate arrives at every block, and resistance shows as the SkiErg's damper setting in the HUD, the analysis and on Strava.</li>
+            <li>One sentence after the workout about why the intervals went the way they did and how your heart rate responded.</li>
+            <li>Eight new long interval workouts, in Swedish and English.</li>
+            <li>The app fits small and portrait windows.</li>
+          </ul>
+        </details>
 
         <details id="v0-8-0" class="n-release">
           <summary>
@@ -286,16 +317,7 @@
         <h2>Coming up</h2>
         <p class="lead">This is what we're working on, sprint by sprint. The order may change.</p>
         <div class="n-sprints">
-          <article id="sprint-1-0" class="n-sprint next">
-            <p class="n-status"><span class="dot" aria-hidden="true"></span>Planned</p>
-            <h3>Sprint 1.0 · <em>Being planned</em></h3>
-            <p>This is on the list, but nothing is decided.</p>
-            <ul>
-              <li>The first beta.</li>
-              <li>Graphics that adapt to your computer.</li>
-              <li>A new trail in the archipelago.</li>
-            </ul>
-          </article>
+          <!-- Nästa sprint läggs in här vid releasen (1.0-nyheten.md, beslut 3). -->
           <article id="senare" class="n-sprint">
             <p class="n-status"><span class="dot" aria-hidden="true"></span>Later</p>
             <h3>After 1.0</h3>
@@ -310,7 +332,7 @@
     </main>
     <footer>
       <span
-        ><span data-name>Skare</span> · always free · Concept2, SkiErg and Strava belong to their owners</span
+        ><span data-name>Skare</span> · first beta · always free · Concept2, SkiErg and Strava belong to their owners</span
       ><a href="index.html">To the home page</a>
     </footer>
   </body>

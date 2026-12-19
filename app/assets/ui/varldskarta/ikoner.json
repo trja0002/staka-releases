@@ -1,0 +1,110 @@
+{
+  "version": 1,
+  "pitchDeg": 32,
+  "pitchById": {
+    "fjalltoppen": 12
+  },
+  "models": {
+    "stadion": "stadion-speakertorn",
+    "mora-kyrka": "church-a",
+    "fjalltoppen": "station-a",
+    "stadshuset": "stadshuset",
+    "slottet": "slottet",
+    "riddarholmskyrkan": "riddarholmskyrkan",
+    "slussen": "slussen-slussport",
+    "trollet": "troll-sovande-a",
+    "kvarnen": "kvarnstuga-a",
+    "hopptornet": "hopptorn-a",
+    "jattedosen": "jattedosen-a"
+  },
+  "entries": {
+    "stadion": {
+      "x": 0,
+      "y": 0,
+      "w": 135,
+      "h": 160,
+      "footX": 78,
+      "footY": 159
+    },
+    "mora-kyrka": {
+      "x": 137,
+      "y": 0,
+      "w": 107,
+      "h": 160,
+      "footX": 85,
+      "footY": 159
+    },
+    "fjalltoppen": {
+      "x": 246,
+      "y": 0,
+      "w": 82,
+      "h": 160,
+      "footX": 41,
+      "footY": 160
+    },
+    "stadshuset": {
+      "x": 330,
+      "y": 0,
+      "w": 172,
+      "h": 160,
+      "footX": 111,
+      "footY": 160
+    },
+    "slottet": {
+      "x": 504,
+      "y": 0,
+      "w": 244,
+      "h": 160,
+      "footX": 170,
+      "footY": 160
+    },
+    "riddarholmskyrkan": {
+      "x": 750,
+      "y": 0,
+      "w": 84,
+      "h": 160,
+      "footX": 61,
+      "footY": 159
+    },
+    "slussen": {
+      "x": 836,
+      "y": 0,
+      "w": 214,
+      "h": 160,
+      "footX": 169,
+      "footY": 160
+    },
+    "trollet": {
+      "x": 1052,
+      "y": 0,
+      "w": 183,
+      "h": 160,
+      "footX": 110,
+      "footY": 159
+    },
+    "kvarnen": {
+      "x": 1237,
+      "y": 0,
+      "w": 164,
+      "h": 160,
+      "footX": 65,
+      "footY": 160
+    },
+    "hopptornet": {
+      "x": 1403,
+      "y": 0,
+      "w": 107,
+      "h": 160,
+      "footX": 35,
+      "footY": 159
+    },
+    "jattedosen": {
+      "x": 1512,
+      "y": 0,
+      "w": 163,
+      "h": 160,
+      "footX": 62,
+      "footY": 160
+    }
+  }
+}

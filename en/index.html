@@ -32,20 +32,20 @@
     <meta property="og:video:width" content="1920" />
     <meta property="og:video:height" content="1080" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"VideoObject","name":"Skare – trailer","description":"Skare 0.9: Söderleden and Slussen, your form over time and eight new long interval workouts.","thumbnailUrl":"https://getskare.stream/media/skare-trailer-en.webp","contentUrl":"https://getskare.stream/media/skare-trailer-en.mp4","uploadDate":"2026-12-12","duration":"PT1M30S","inLanguage":"en"}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"VideoObject","name":"Skare – trailer","description":"Skare 1.0: the first beta, quicker between rides, the archipelago, workouts that talk to you, weight and cycling.","thumbnailUrl":"https://getskare.stream/media/skare-trailer-en.webp","contentUrl":"https://getskare.stream/media/skare-trailer-en.mp4","uploadDate":"2026-12-12","duration":"PT1M30S","inLanguage":"en"}</script>
     <script>
       // Stängd banderoll döljs före första målningen (valet sparas av site.js).
       try {
-        if (localStorage.getItem('staka-site-banner') === 'alpha-v1')
+        if (localStorage.getItem('staka-site-banner') === 'beta-v1')
           document.documentElement.classList.add('banner-closed');
       } catch {}
     </script>
-    <script type="module" crossorigin src="../assets/site-C_1RuPe1.js"></script>
-    <link rel="stylesheet" crossorigin href="../assets/site-B38cCz8p.css">
+    <script type="module" crossorigin src="../assets/site-BdXIv5af.js"></script>
+    <link rel="stylesheet" crossorigin href="../assets/site-DKYMeV8v.css">
   </head>
   <body class="draft-a">
     <div class="banner" data-banner role="note" aria-label="About this version">
-      <p><strong><span data-name>Skare</span> is in early alpha</strong> and changes fast. The source code will be released under MIT when we reach version 1, once the codebase has settled.</p>
+      <p><strong><span data-name>Skare</span> is in its first beta.</strong> Everything works, but some things may change before 1.0. <a href="#beta">What that means</a></p>
       <button type="button" class="banner-close" data-banner-close aria-label="Close the message">
         ×
       </button>
@@ -580,15 +580,15 @@
       -->
       <section id="nytt" class="news-teaser">
         <div class="nt-head">
-          <p class="eyebrow">New in 0.9.0 · <time datetime="2026-12-17">17 December 2026</time></p>
-          <h2>Södermalm has its cliffs and quays, and after each workout you see where your form is heading.</h2>
+          <p class="eyebrow">New in 1.0.0-beta.1 · <time datetime="2026-12-19">19 December 2026</time></p>
+          <h2>The first beta: everything works, and your workouts come with you.</h2>
           <a class="nt-more" href="nyheter.html">All news and what's coming</a>
         </div>
         <ul>
-          <li>Söderleden towards Stockholm, and Slussen with cliff stairs, quay stairs and the rock of Södermalm along the ice. The houses along the trail through Gamla stan are finished.</li>
-          <li>Your form: the power curve per period, critical power that updates after your workouts, and predictions from 500 m to 10 km.</li>
-          <li>Trails run through several worlds, and the trail picker sorts them by length and feel.</li>
-          <li>The gate arrives at every block, and resistance shows as the damper setting. Eight new long interval workouts are waiting in the library.</li>
+          <li>Home, workouts, history and profile open straight away. The world loads only when you press Ride.</li>
+          <li>The Stockholm trail heads out into the archipelago, across the ice and past the lime kiln, the cairns, the beacon and the lighthouse.</li>
+          <li>All 85 workouts talk to you as you ski, and the series have their own tab with three new series.</li>
+          <li>Enter your weight to see W/kg, and ride a bike in Skare with a trainer or power meter.</li>
         </ul>
       </section>
 
@@ -625,9 +625,9 @@
         <p class="small" data-webapp-hint>SkiErg over USB needs Chrome or Edge. Bluetooth to Zwift needs the desktop app.</p>
         <!-- Versionen fylls i av bygget ur desktop/package.json (site/vite.config.ts); den ändras aldrig för hand. -->
         <p class="small">
-          Version <span data-version>0.9.0</span> ·
+          Version <span data-version>1.0.0-beta.1</span> ·
           <span
-            >free · the source code will be released under MIT at version 1 · the app isn't signed, see the guide below.</span
+            >free · the source code opens under MIT with the beta · the app isn't signed, see the guide below.</span
           >
         </p>
       </section>
@@ -645,6 +645,11 @@
 
       <section id="fragor" class="faq">
         <h2>Frequently asked questions</h2>
+        <details id="beta">
+          <summary>What does first beta mean?</summary>
+          <p>Everything in the app works, and the workouts you save come with you when you update. The look, the trails and where things are may change before 1.0.</p>
+          <p>If you find a bug, open an <a href="https://github.com/trja0002/staka-releases/issues">issue on GitHub</a> with what you did, what happened and the version. You will find it in the app under Profile.</p>
+        </details>
         <details>
           <summary>Why can't you ski together?</summary>
           <p>Skiing together needs servers, and servers cost money every month. Then the app couldn't be free. The Bridge lets you ski with others in Zwift or similar apps.</p>
@@ -663,7 +668,7 @@
         </details>
         <details>
           <summary>Is the source code open?</summary>
-          <p>Not yet. The source code will be released under the MIT licence when we reach version 1, once the codebase has settled. The app is free to download already.</p>
+          <p>Not yet. The source code will be opened under the MIT licence when the beta is released.</p>
         </details>
       </section>
 
@@ -686,7 +691,7 @@
       </section>
     </main>
     <footer>
-      <span><span data-name>Skare</span> · always free</span
+      <span><span data-name>Skare</span> · first beta · always free</span
       ><a href="#hjalte">Back to top</a>
     </footer>
   </body>

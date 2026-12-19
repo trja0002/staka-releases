@@ -1,0 +1,1 @@
+import{$a as e,Lr as t,O as n,qt as r}from"./app-shared-DQm6t3Mv.js";function i(i){r(i),n(e(t(i).environment))}export{i as preloadWorldAssets};

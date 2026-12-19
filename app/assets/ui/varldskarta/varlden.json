@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "inputHash": "5834eba3",
+  "inputHash": "a053ba17",
   "cellM": 16,
   "minX": -6064,
   "minZ": -3712,
@@ -43,5 +43,73 @@
       }
     }
   ],
-  "buildings": 6387
+  "buildings": 6387,
+  "landmarks": [
+    {
+      "id": "stadion",
+      "asset": "stadion-speakertorn",
+      "x": -66,
+      "z": 9
+    },
+    {
+      "id": "mora-kyrka",
+      "asset": "church-a",
+      "x": 2150,
+      "z": 636
+    },
+    {
+      "id": "fjalltoppen",
+      "asset": "station-a",
+      "x": 325,
+      "z": -2075
+    },
+    {
+      "id": "stadshuset",
+      "asset": "stadshuset",
+      "x": 4752,
+      "z": 1236
+    },
+    {
+      "id": "slottet",
+      "asset": "slottet",
+      "x": 5712,
+      "z": 1325
+    },
+    {
+      "id": "riddarholmskyrkan",
+      "asset": "riddarholmskyrkan",
+      "x": 5297,
+      "z": 1566
+    },
+    {
+      "id": "slussen",
+      "asset": "slussen-slussport",
+      "x": 5594,
+      "z": 1880
+    },
+    {
+      "id": "trollet",
+      "asset": "troll-sovande-a",
+      "x": -4471,
+      "z": -4
+    },
+    {
+      "id": "kvarnen",
+      "asset": "kvarnstuga-a",
+      "x": -4570,
+      "z": -134
+    },
+    {
+      "id": "hopptornet",
+      "asset": "hopptorn-a",
+      "x": -3519,
+      "z": -998
+    },
+    {
+      "id": "jattedosen",
+      "asset": "jattedosen-a",
+      "x": -4565,
+      "z": -1257
+    }
+  ]
 }
