@@ -35,8 +35,8 @@
           document.documentElement.classList.add('banner-closed');
       } catch {}
     </script>
-    <script type="module" crossorigin src="./assets/site-sFUj_9qr.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/site-BxAQB2sr.css">
+    <script type="module" crossorigin src="./assets/site-_I4oZw3J.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/site-v9UUp_nT.css">
   </head>
   <body class="draft-a news">
     <div class="banner" data-banner role="note" aria-label="Om versionen">
@@ -104,10 +104,11 @@
             <a href="#v0-9-0"><b>0.9.0</b><small data-t>17 dec</small></a>
           </li>
           <li class="done">
-            <a href="#v1-0-0-beta-1"><b>1.0 beta</b><small data-t>19 dec</small></a>
+            <a href="#v1-0-0-beta-1"><b>beta 1</b><small data-t>19 dec</small></a>
           </li>
+          <!-- Beta.2: datumet är det planerade släppet (beta-2-release.md, rad 11). -->
           <li class="done current">
-            <a href="#v1-0-0-beta-1-1"><b>beta.1.1</b><small data-t>19 dec</small></a>
+            <a href="#v1-0-0-beta-2"><b>beta 2</b><small data-t>30 dec</small></a>
           </li>
         </ol>
       </section>
@@ -116,80 +117,48 @@
         <p data-t class="eyebrow">Del 1</p>
         <h2 data-t>Nyheter per version</h2>
 
-        <article id="v1-0-0-beta-1-1" class="n-release latest">
+        <!-- Beta.2: utkast (RL-01). Raderna stäms av mot avsnitt 3 i docs/sprintar/beta-2-release.md före släppet. -->
+        <article id="v1-0-0-beta-2" class="n-release latest">
           <header>
-            <h3><span data-name>Skare</span> 1.0.0-beta.1.1</h3>
-            <time data-t datetime="2026-12-19">19 december 2026</time>
+            <h3><span data-name>Skare</span> 1.0.0-beta.2</h3>
+            <time data-t datetime="2026-12-24">24 december 2026</time>
             <span data-t class="n-tag">Senaste</span>
           </header>
           <p data-t class="n-lead">
-            En snabbfix för betan: Bluetooth fungerar igen i skrivbordsappen.
+            Cykla eller spring i Skare: en egen cyklist och en egen löpare i spåret, och pass som
+            följer din form.
           </p>
           <div class="n-groups">
             <div>
-              <h4 data-t>Bluetooth</h4>
+              <h4 data-t>Cykeln</h4>
               <ul>
                 <li data-t>
-                  I 1.0.0-beta.1 avbröt skrivbordsappen sin egen sökning efter Bluetooth-enheter
-                  innan du hann välja. Nu står listan öppen tills du valt.
+                  Cyklar du, trampar en cyklist på en fatbike i fåran mellan skidspåren, i din
+                  kadens och med cykelns egen fart.
                 </li>
-                <li data-t>Trainern och effektmätaren ansluter igen.</li>
-                <li data-t>Pulsbandet ansluter igen.</li>
-                <li data-t>SkiErg via Bluetooth (PM5) ansluter igen.</li>
+                <li data-t>På cykeln möter du dina tidigare cykelpass som ghostar.</li>
+                <!-- Rad 2: "på väg" tills trainerstyrningens flagga är borta. -->
+                <li data-t>
+                  På väg: Skare styr trainern efter banan, så att backarna känns i benen.
+                </li>
               </ul>
             </div>
             <div>
-              <h4 data-t>Tydligare besked</h4>
+              <h4 data-t>Löpningen</h4>
               <ul>
                 <li data-t>
-                  Är Bluetooth avstängt eller blockerat på datorn säger Skare det, och hur du slår
-                  på det eller ansluter PM5:an med USB i stället.
+                  Springer du med klockan eller på löpband, springer en löpare i fåran i din fart.
                 </li>
                 <li data-t>
-                  Hittas ingen enhet får du tips om hur den vaknar. Avbryter du själv visas inget
-                  fel.
-                </li>
-              </ul>
-            </div>
-          </div>
-        </article>
-
-        <article id="v1-0-0-beta-1" class="n-release">
-          <header>
-            <h3><span data-name>Skare</span> 1.0.0-beta.1</h3>
-            <time data-t datetime="2026-12-19">19 december 2026</time>
-          </header>
-          <p data-t class="n-lead">
-            Första betan: allt går att använda, och dina pass följer med framåt.
-          </p>
-          <div class="n-groups">
-            <div>
-              <h4 data-t>Snabbare mellan åkturerna</h4>
-              <ul>
-                <li data-t>
-                  Hem, pass, historik och profil öppnas direkt. Världen laddas först när du trycker
-                  på Åk.
-                </li>
-                <li data-t>Nedräkningen börjar när världen är redo, aldrig ovanpå laddvyn.</li>
-                <li data-t>Efter summeringen är du tillbaka på hem utan att vänta.</li>
-                <li data-t>Pilarna och Enter når allt, också panelen Utrustning.</li>
-              </ul>
-            </div>
-            <div>
-              <h4 data-t>Världen</h4>
-              <ul>
-                <li data-t>
-                  Stockholmsleden går ut i skärgården, över isen och förbi kalkugnen, kumlen, båken
-                  och fyrlyktan. Ejdrarna simmar i vaken vid bastun.
+                  Tempo per kilometer, pulszoner, fartkurva och löpghostar, och löpturen går till
+                  Strava som virtuell löpning.
                 </li>
                 <li data-t>
-                  Världskartan är målad som en helhet, med elva landmärken på sina riktiga platser.
+                  I intervallpass springer intervall-ghosten i ditt tempo från förra gången.
                 </li>
+                <!-- Rad 4: stryks för den källa som blir provad på hårdvara. -->
                 <li data-t>
-                  Kartan i banväljaren är ett vinterlandskap med snötyngd skog och låg vintersol.
-                </li>
-                <li data-t>
-                  Grafiken anpassar sig efter din dator och mäter aldrig om mitt i en åktur.
+                  Löpningen är inte provad med en riktig klocka eller ett riktigt löpband än.
                 </li>
               </ul>
             </div>
@@ -197,34 +166,27 @@
               <h4 data-t>Passen</h4>
               <ul>
                 <li data-t>
-                  Alla 85 pass pratar med dig under åkturen: hur passet är upplagt, pepp, tekniktips
-                  och skidhistoria. Du stänger av dem i Profil.
+                  Intervallernas mål kommer ur din egen kraftkurva de senaste sex veckorna, och FTP
+                  följer eFTP efter dina pass.
                 </li>
                 <li data-t>
-                  Serierna har en egen flik. Följ serien gör nästa steg till dagens pass, och tre
-                  nya serier väntar.
+                  Statistiken har en intervallkurva: hur dina set utvecklas, och hur mycket effekten
+                  tappar vid samma puls.
+                </li>
+                <li data-t>
+                  Pass med simulerad effekt räknas inte in i kraftkurvan, eFTP eller formen.
                 </li>
               </ul>
             </div>
             <div>
-              <h4 data-t>Kroppen och utrustningen</h4>
+              <h4 data-t>Världen</h4>
               <ul>
                 <li data-t>
-                  Skriv in din vikt i Profil, så visas W/kg. Vikten påverkar farten som i
-                  verkligheten, mest i backarna.
+                  Fjällån rinner, och Forsrundan går förbi det stora fallet där osen stiger ur
+                  ravinen.
                 </li>
-                <li data-t>
-                  Cykla i Skare med en trainer eller effektmätare: åkaren stakar i takt med din
-                  kadens.
-                </li>
-                <li data-t>
-                  På cykeln visas watten som ett snitt över 3 sekunder, och passet pausar när du
-                  slutar trampa. Cykelpassen går till Strava som virtuell cykeltur.
-                </li>
-                <li data-t>
-                  Varje sport har sin egen FTP och kraftkurva, och Översikt och Statistik visar en
-                  sport i taget.
-                </li>
+                <!-- Rad 14: bekräftas med RL-02:s perf:ab mot beta.1. -->
+                <li data-t>Världen ritas snabbare än i beta 1, mest på Ultra.</li>
               </ul>
             </div>
             <div>
@@ -243,6 +205,70 @@
             </div>
           </div>
         </article>
+
+        <details id="v1-0-0-beta-1" class="n-release">
+          <summary>
+            <h3><span data-name>Skare</span> 1.0.0-beta.1</h3>
+            <time data-t datetime="2026-12-19">19 december 2026</time>
+            <span data-t class="n-sum"
+              >Första betan: snabbare mellan åkturerna, skärgården och vikten</span
+            >
+          </summary>
+          <ul class="n-list">
+            <li data-t>
+              Hem, pass, historik och profil öppnas direkt. Världen laddas först när du trycker på
+              Åk.
+            </li>
+            <li data-t>Nedräkningen börjar när världen är redo, aldrig ovanpå laddvyn.</li>
+            <li data-t>Efter summeringen är du tillbaka på hem utan att vänta.</li>
+            <li data-t>Pilarna och Enter når allt, också panelen Utrustning.</li>
+            <li data-t>
+              Stockholmsleden går ut i skärgården, över isen och förbi kalkugnen, kumlen, båken och
+              fyrlyktan. Ejdrarna simmar i vaken vid bastun.
+            </li>
+            <li data-t>
+              Världskartan är målad som en helhet, med elva landmärken på sina riktiga platser.
+            </li>
+            <li data-t>
+              Kartan i banväljaren är ett vinterlandskap med snötyngd skog och låg vintersol.
+            </li>
+            <li data-t>
+              Grafiken anpassar sig efter din dator och mäter aldrig om mitt i en åktur.
+            </li>
+            <li data-t>
+              Alla 85 pass pratar med dig under åkturen: hur passet är upplagt, pepp, tekniktips och
+              skidhistoria. Du stänger av dem i Profil.
+            </li>
+            <li data-t>
+              Serierna har en egen flik. Följ serien gör nästa steg till dagens pass, och tre nya
+              serier väntar.
+            </li>
+            <li data-t>
+              Skriv in din vikt i Profil, så visas W/kg. Vikten påverkar farten som i verkligheten,
+              mest i backarna.
+            </li>
+            <li data-t>
+              Cykla i Skare med en trainer eller effektmätare: åkaren stakar i takt med din kadens.
+            </li>
+            <li data-t>
+              På cykeln visas watten som ett snitt över 3 sekunder, och passet pausar när du slutar
+              trampa. Cykelpassen går till Strava som virtuell cykeltur.
+            </li>
+            <li data-t>
+              Varje sport har sin egen FTP och kraftkurva, och Översikt och Statistik visar en sport
+              i taget.
+            </li>
+            <li data-t>
+              Allt i appen går att använda, och passen du sparar följer med när du uppdaterar.
+              Utseendet, banorna och var saker ligger kan ändras före 1.0.
+            </li>
+            <li data-t>
+              Hittar du ett fel, skriv ett
+              <a href="https://github.com/trja0002/staka-releases/issues">ärende på GitHub</a>
+              med vad du gjorde, vad som hände och versionen. Den står i appen under Profil.
+            </li>
+          </ul>
+        </details>
 
         <details id="v0-9-0" class="n-release">
           <summary>

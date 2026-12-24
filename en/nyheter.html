@@ -35,8 +35,8 @@
           document.documentElement.classList.add('banner-closed');
       } catch {}
     </script>
-    <script type="module" crossorigin src="../assets/site-sFUj_9qr.js"></script>
-    <link rel="stylesheet" crossorigin href="../assets/site-BxAQB2sr.css">
+    <script type="module" crossorigin src="../assets/site-_I4oZw3J.js"></script>
+    <link rel="stylesheet" crossorigin href="../assets/site-v9UUp_nT.css">
   </head>
   <body class="draft-a news">
     <div class="banner" data-banner role="note" aria-label="About this version">
@@ -90,10 +90,11 @@
             <a href="#v0-9-0"><b>0.9.0</b><small>17 Dec</small></a>
           </li>
           <li class="done">
-            <a href="#v1-0-0-beta-1"><b>1.0 beta</b><small>19 Dec</small></a>
+            <a href="#v1-0-0-beta-1"><b>beta 1</b><small>19 Dec</small></a>
           </li>
+          <!-- Beta.2: datumet är det planerade släppet (beta-2-release.md, rad 11). -->
           <li class="done current">
-            <a href="#v1-0-0-beta-1-1"><b>beta.1.1</b><small>19 Dec</small></a>
+            <a href="#v1-0-0-beta-2"><b>beta 2</b><small>30 Dec</small></a>
           </li>
         </ol>
       </section>
@@ -102,72 +103,48 @@
         <p class="eyebrow">Part 1</p>
         <h2>News by version</h2>
 
-        <article id="v1-0-0-beta-1-1" class="n-release latest">
+        <!-- Beta.2: utkast (RL-01). Raderna stäms av mot avsnitt 3 i docs/sprintar/beta-2-release.md före släppet. -->
+        <article id="v1-0-0-beta-2" class="n-release latest">
           <header>
-            <h3><span data-name>Skare</span> 1.0.0-beta.1.1</h3>
-            <time datetime="2026-12-19">19 December 2026</time>
+            <h3><span data-name>Skare</span> 1.0.0-beta.2</h3>
+            <time datetime="2026-12-24">24 December 2026</time>
             <span class="n-tag">Latest</span>
           </header>
-          <p class="n-lead">A quick fix for the beta: Bluetooth works again in the desktop app.</p>
+          <p class="n-lead">Ride or run in Skare: your own cyclist and runner in the tracks, and workouts that follow your form.</p>
           <div class="n-groups">
             <div>
-              <h4>Bluetooth</h4>
+              <h4>Cycling</h4>
               <ul>
-                <li>In 1.0.0-beta.1 the desktop app cancelled its own search for Bluetooth devices before you could choose one. Now the list stays open until you have chosen.</li>
-                <li>The trainer and the power meter connect again.</li>
-                <li>The heart rate strap connects again.</li>
-                <li>The SkiErg over Bluetooth (PM5) connects again.</li>
+                <li>Ride a bike and a cyclist on a fat bike pedals in the groove between the ski tracks, at your cadence and at a bike's own speed.</li>
+                <li>On the bike you meet your earlier rides as ghosts.</li>
+                <!-- Rad 2: "på väg" tills trainerstyrningens flagga är borta. -->
+                <li>Coming: Skare controls your trainer along the trail, so you feel the hills in your legs.</li>
               </ul>
             </div>
             <div>
-              <h4>Clearer messages</h4>
+              <h4>Running</h4>
               <ul>
-                <li>If Bluetooth is off or blocked on the computer, Skare says so, and how to turn it on or connect the PM5 by USB instead.</li>
-                <li>If no device is found, you get tips on how to wake it. If you cancel yourself, no error is shown.</li>
-              </ul>
-            </div>
-          </div>
-        </article>
-
-        <article id="v1-0-0-beta-1" class="n-release">
-          <header>
-            <h3><span data-name>Skare</span> 1.0.0-beta.1</h3>
-            <time datetime="2026-12-19">19 December 2026</time>
-          </header>
-          <p class="n-lead">The first beta: everything works, and your workouts come with you.</p>
-          <div class="n-groups">
-            <div>
-              <h4>Quicker between rides</h4>
-              <ul>
-                <li>Home, workouts, history and profile open straight away. The world loads only when you press Ride.</li>
-                <li>The countdown starts once the world is ready, never on top of the loading screen.</li>
-                <li>After the summary you're back home without waiting.</li>
-                <li>The arrow keys and Enter reach everything, including the Equipment panel.</li>
-              </ul>
-            </div>
-            <div>
-              <h4>The world</h4>
-              <ul>
-                <li>The Stockholm trail heads out into the archipelago, across the ice and past the lime kiln, the cairns, the beacon and the lighthouse. Eiders swim in the hole in the ice by the sauna.</li>
-                <li>The world map is painted as one whole, with eleven landmarks in their real places.</li>
-                <li>The map in the trail picker is a winter landscape with snow-laden forest and a low winter sun.</li>
-                <li>The graphics adapt to your computer and never re-measure in the middle of a ride.</li>
+                <li>Run with your watch or on a treadmill and a runner runs in the groove at your pace.</li>
+                <li>Pace per kilometre, heart rate zones, a pace curve and running ghosts, and the run goes to Strava as a virtual run.</li>
+                <li>In interval workouts the interval ghost runs at your pace from last time.</li>
+                <!-- Rad 4: stryks för den källa som blir provad på hårdvara. -->
+                <li>Running hasn't been tested with a real watch or a real treadmill yet.</li>
               </ul>
             </div>
             <div>
               <h4>Workouts</h4>
               <ul>
-                <li>All 85 workouts talk to you as you ski: how the session is built, encouragement, technique tips and ski history. You can turn them off in Profile.</li>
-                <li>Series have their own tab. Follow the series makes the next step today's workout, and three new series are waiting.</li>
+                <li>Interval targets come from your own power curve over the last six weeks, and FTP follows eFTP after your workouts.</li>
+                <li>Statistics have an interval curve: how your sets develop, and how much power drops at the same heart rate.</li>
+                <li>Workouts with simulated power don't count towards your power curve, eFTP or form.</li>
               </ul>
             </div>
             <div>
-              <h4>Body and equipment</h4>
+              <h4>The world</h4>
               <ul>
-                <li>Enter your weight in Profile to see W/kg. Weight affects your speed as it would on snow, mostly on the hills.</li>
-                <li>Ride a bike in Skare with a trainer or power meter: the skier poles in time with your cadence.</li>
-                <li>On the bike, watts are shown as a 3-second average, and the workout pauses when you stop pedalling. Bike workouts go to Strava as virtual rides.</li>
-                <li>Each sport has its own FTP and power curve, and Overview and Statistics show one sport at a time.</li>
+                <li>Fjällån flows, and Forsrundan runs past the great waterfall where the mist rises from the ravine.</li>
+                <!-- Rad 14: bekräftas med RL-02:s perf:ab mot beta.1. -->
+                <li>The world draws faster than in beta 1, most of all on Ultra.</li>
               </ul>
             </div>
             <div>
@@ -179,6 +156,34 @@
             </div>
           </div>
         </article>
+
+        <details id="v1-0-0-beta-1" class="n-release">
+          <summary>
+            <h3><span data-name>Skare</span> 1.0.0-beta.1</h3>
+            <time datetime="2026-12-19">19 December 2026</time>
+            <span class="n-sum"
+              >The first beta: quicker between rides, the archipelago and your weight</span
+            >
+          </summary>
+          <ul class="n-list">
+            <li>Home, workouts, history and profile open straight away. The world loads only when you press Ride.</li>
+            <li>The countdown starts once the world is ready, never on top of the loading screen.</li>
+            <li>After the summary you're back home without waiting.</li>
+            <li>The arrow keys and Enter reach everything, including the Equipment panel.</li>
+            <li>The Stockholm trail heads out into the archipelago, across the ice and past the lime kiln, the cairns, the beacon and the lighthouse. Eiders swim in the hole in the ice by the sauna.</li>
+            <li>The world map is painted as one whole, with eleven landmarks in their real places.</li>
+            <li>The map in the trail picker is a winter landscape with snow-laden forest and a low winter sun.</li>
+            <li>The graphics adapt to your computer and never re-measure in the middle of a ride.</li>
+            <li>All 85 workouts talk to you as you ski: how the session is built, encouragement, technique tips and ski history. You can turn them off in Profile.</li>
+            <li>Series have their own tab. Follow the series makes the next step today's workout, and three new series are waiting.</li>
+            <li>Enter your weight in Profile to see W/kg. Weight affects your speed as it would on snow, mostly on the hills.</li>
+            <li>Ride a bike in Skare with a trainer or power meter: the skier poles in time with your cadence.</li>
+            <li>On the bike, watts are shown as a 3-second average, and the workout pauses when you stop pedalling. Bike workouts go to Strava as virtual rides.</li>
+            <li>Each sport has its own FTP and power curve, and Overview and Statistics show one sport at a time.</li>
+            <li>Everything in the app works, and the workouts you save come with you when you update. The look, the trails and where things are may change before 1.0.</li>
+            <li>If you find a bug, open an <a href="https://github.com/trja0002/staka-releases/issues">issue on GitHub</a> with what you did, what happened and the version. You will find it in the app under Profile.</li>
+          </ul>
+        </details>
 
         <details id="v0-9-0" class="n-release">
           <summary>

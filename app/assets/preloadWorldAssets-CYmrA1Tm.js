@@ -1,0 +1,1 @@
+import{sn as e}from"./qualityStore-DiXhqhvx.js";import{c as t}from"./gltfSweep-B63rPQY-.js";import{l as n}from"./worldCamera-Dk-aTbTX.js";import{n as r}from"./WorldEvents-CWkeFCne.js";function i(i){n(i),r(e(t(i).environment))}export{i as preloadWorldAssets};

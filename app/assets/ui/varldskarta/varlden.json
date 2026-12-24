@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "inputHash": "a053ba17",
+  "inputHash": "18889134",
   "cellM": 16,
-  "minX": -6064,
+  "minX": -6576,
   "minZ": -3712,
-  "cols": 854,
+  "cols": 886,
   "rows": 451,
   "parts": [
     "granskogen",
@@ -36,14 +36,14 @@
         "y": 260
       },
       "rect": {
-        "minX": -1664,
+        "minX": -2176,
         "minZ": -2176,
         "maxX": 1664,
         "maxZ": 1408
       }
     }
   ],
-  "buildings": 6387,
+  "buildings": 6393,
   "landmarks": [
     {
       "id": "stadion",

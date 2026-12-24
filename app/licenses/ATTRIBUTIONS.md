@@ -23,6 +23,11 @@ Genereras av `pnpm assets:attributions` från `assets/manifest.json`. Redigera i
 | rock-c-lod1 | Skare (genererad med Blender 5.3) | Proprietary-Own | Procedurell: tools/blender/rock.py | Krävs inte |
 | rock-d | Skare (genererad med Blender 5.3) | Proprietary-Own | Procedurell: tools/blender/rock.py | Krävs inte |
 | rock-d-lod1 | Skare (genererad med Blender 5.3) | Proprietary-Own | Procedurell: tools/blender/rock.py | Krävs inte |
+| fatbike-pr2 | Skare (PR #2, genererad med Blender 4.3) | Proprietary-Own | Procedurell: tools/blender/fatbike_skare.py | Krävs inte |
+| fatbike | Skare (genererad med Blender 5.3, ombyggd ur PR #2) | Proprietary-Own | Procedurell: tools/blender/fatbike.py | Krävs inte |
+| fatbike-lod1 | Skare (genererad med Blender 5.3, ombyggd ur PR #2) | Proprietary-Own | Procedurell: tools/blender/fatbike.py | Krävs inte |
+| fatbike-lod2 | Skare (genererad med Blender 5.3, ombyggd ur PR #2) | Proprietary-Own | Procedurell: tools/blender/fatbike.py | Krävs inte |
+| fatbike-prov | Skare (genererad med Blender 5.3) | Proprietary-Own | Procedurell: tools/blender/fatbike.py | Krävs inte |
 | skier-body | MakeHuman/MPFB (CC0) bearbetad av Skare | CC0-1.0 | Procedurell: tools/blender/skier_body.py | Krävs inte |
 | skier-body-lod1 | MakeHuman/MPFB (CC0) bearbetad av Skare | CC0-1.0 | Procedurell: tools/blender/skier_body.py | Krävs inte |
 | skier-body-lod2 | MakeHuman/MPFB (CC0) bearbetad av Skare | CC0-1.0 | Procedurell: tools/blender/skier_body.py | Krävs inte |
@@ -447,6 +452,7 @@ Genereras av `pnpm assets:attributions` från `assets/manifest.json`. Redigera i
 | morasign-konditori-lod1 | Skare (genererad med Blender 5.3; bokstäverna är konturer efter Libre Baskerville Bold, SIL OFL-1.1, assets-src/fonts/libre-baskerville/) | Proprietary-Own | Procedurell: tools/blender/stockholm_props.py | Krävs inte |
 | trim-vinter | Skare (genererad med pnpm assets:trim) | Proprietary-Own | Procedurell: scripts/assets/trim.ts | Krävs inte |
 | trim-teknik | Skare (genererad med pnpm assets:trim) | Proprietary-Own | Procedurell: scripts/assets/trim.ts | Krävs inte |
+| trim-slat | Skare (genererad med pnpm assets:trim) | Proprietary-Own | Procedurell: scripts/assets/trim.ts | Krävs inte |
 | trim-stad | Skare (genererad med pnpm assets:trim) | Proprietary-Own | Procedurell: scripts/assets/trim.ts | Krävs inte |
 | trim-tra | Skare (genererad med pnpm assets:trim) | Proprietary-Own | Procedurell: scripts/assets/trim.ts | Krävs inte |
 | trim-folk | Skare (genererad med pnpm assets:trim) | Proprietary-Own | Procedurell: scripts/assets/trim.ts | Krävs inte |
@@ -1033,3 +1039,56 @@ Genereras av `pnpm assets:attributions` från `assets/manifest.json`. Redigera i
 | ejder-a-lod1 | Skare (grundform: AI-utkast från Meshy i lågpoly; klassad, materialsatt, snö och LOD i Blender 5.3) | CC-BY-4.0 | AI-utkast (Meshy): tools/blender/import_fyllnad.py | Skare-projektet, genererad med Meshy (meshy.ai) |
 | ejder-b | Skare (grundform: AI-utkast från Meshy i lågpoly; klassad, materialsatt, snö och LOD i Blender 5.3) | CC-BY-4.0 | AI-utkast (Meshy): tools/blender/import_fyllnad.py | Skare-projektet, genererad med Meshy (meshy.ai) |
 | ejder-b-lod1 | Skare (grundform: AI-utkast från Meshy i lågpoly; klassad, materialsatt, snö och LOD i Blender 5.3) | CC-BY-4.0 | AI-utkast (Meshy): tools/blender/import_fyllnad.py | Skare-projektet, genererad med Meshy (meshy.ai) |
+| thn-sluss-murandstod-b | Skare (grundform: AI-utkast från Meshy i lågpoly; klassad, materialsatt, snö och LOD i Blender 5.3) | CC-BY-4.0 | AI-utkast (Meshy): tools/blender/import_fyllnad.py | Skare-projektet, genererad med Meshy (meshy.ai) |
+| thn-sluss-murandstod-b-lod1 | Skare (grundform: AI-utkast från Meshy i lågpoly; klassad, materialsatt, snö och LOD i Blender 5.3) | CC-BY-4.0 | AI-utkast (Meshy): tools/blender/import_fyllnad.py | Skare-projektet, genererad med Meshy (meshy.ai) |
+| thn-sluss-portmaskin-a | Skare (grundform: AI-utkast från Meshy i lågpoly; klassad, materialsatt, snö och LOD i Blender 5.3) | CC-BY-4.0 | AI-utkast (Meshy): tools/blender/import_fyllnad.py | Skare-projektet, genererad med Meshy (meshy.ai) |
+| thn-sluss-portmaskin-a-lod1 | Skare (grundform: AI-utkast från Meshy i lågpoly; klassad, materialsatt, snö och LOD i Blender 5.3) | CC-BY-4.0 | AI-utkast (Meshy): tools/blender/import_fyllnad.py | Skare-projektet, genererad med Meshy (meshy.ai) |
+| thn-sluss-stenpost-a | Skare (grundform: AI-utkast från Meshy i lågpoly; klassad, materialsatt, snö och LOD i Blender 5.3) | CC-BY-4.0 | AI-utkast (Meshy): tools/blender/import_fyllnad.py | Skare-projektet, genererad med Meshy (meshy.ai) |
+| thn-sluss-stenpost-a-lod1 | Skare (grundform: AI-utkast från Meshy i lågpoly; klassad, materialsatt, snö och LOD i Blender 5.3) | CC-BY-4.0 | AI-utkast (Meshy): tools/blender/import_fyllnad.py | Skare-projektet, genererad med Meshy (meshy.ai) |
+| thn-kattingpollare-a | Skare (grundform: AI-utkast från Meshy i lågpoly; klassad, materialsatt, snö och LOD i Blender 5.3) | CC-BY-4.0 | AI-utkast (Meshy): tools/blender/import_fyllnad.py | Skare-projektet, genererad med Meshy (meshy.ai) |
+| thn-kattingpollare-a-lod1 | Skare (grundform: AI-utkast från Meshy i lågpoly; klassad, materialsatt, snö och LOD i Blender 5.3) | CC-BY-4.0 | AI-utkast (Meshy): tools/blender/import_fyllnad.py | Skare-projektet, genererad med Meshy (meshy.ai) |
+| nedre-bron-a | Skare (grundform: AI-utkast från Meshy i lågpoly, måttsatt och uppdelat i delar; klassat efter delarna, materialsatt, AO och LOD i Blender) | CC-BY-4.0 | AI-utkast (Meshy): tools/blender/import_fyllnad.py | Skare-projektet, genererad med Meshy (meshy.ai) |
+| nedre-bron-a-lod1 | Skare (grundform: AI-utkast från Meshy i lågpoly, måttsatt och uppdelat i delar; klassat efter delarna, materialsatt, AO och LOD i Blender) | CC-BY-4.0 | AI-utkast (Meshy): tools/blender/import_fyllnad.py | Skare-projektet, genererad med Meshy (meshy.ai) |
+| nedre-bron-a-lod2 | Skare (grundform: AI-utkast från Meshy i lågpoly, måttsatt och uppdelat i delar; klassat efter delarna, materialsatt, AO och LOD i Blender) | CC-BY-4.0 | AI-utkast (Meshy): tools/blender/import_fyllnad.py | Skare-projektet, genererad med Meshy (meshy.ai) |
+| vindbrygga-a | Skare (grundform: AI-utkast från Meshy i lågpoly, måttsatt och uppdelat i delar med material; klassat efter materialen, AO och LOD i Blender) | CC-BY-4.0 | AI-utkast (Meshy): tools/blender/import_fyllnad.py | Skare-projektet, genererad med Meshy (meshy.ai) |
+| vindbrygga-a-lod1 | Skare (grundform: AI-utkast från Meshy i lågpoly, måttsatt och uppdelat i delar med material; klassat efter materialen, AO och LOD i Blender) | CC-BY-4.0 | AI-utkast (Meshy): tools/blender/import_fyllnad.py | Skare-projektet, genererad med Meshy (meshy.ai) |
+| thn-kammarmur-a | Skare (genererad med Blender 5.3) | Proprietary-Own | Procedurell: tools/blender/slussen.py | Krävs inte |
+| thn-kammarmur-a-lod1 | Skare (genererad med Blender 5.3) | Proprietary-Own | Procedurell: tools/blender/slussen.py | Krävs inte |
+| thn-kammarmur-b | Skare (genererad med Blender 5.3) | Proprietary-Own | Procedurell: tools/blender/slussen.py | Krävs inte |
+| thn-kammarmur-b-lod1 | Skare (genererad med Blender 5.3) | Proprietary-Own | Procedurell: tools/blender/slussen.py | Krävs inte |
+| thn-porthuvud-a | Skare (genererad med Blender 5.3) | Proprietary-Own | Procedurell: tools/blender/slussen.py | Krävs inte |
+| thn-porthuvud-a-lod1 | Skare (genererad med Blender 5.3) | Proprietary-Own | Procedurell: tools/blender/slussen.py | Krävs inte |
+| thn-porthuvud-a-lod2 | Skare (genererad med Blender 5.3) | Proprietary-Own | Procedurell: tools/blender/slussen.py | Krävs inte |
+| thn-mellanbron-a | Skare (genererad med Blender 5.3) | Proprietary-Own | Procedurell: tools/blender/slussen.py | Krävs inte |
+| thn-mellanbron-a-lod1 | Skare (genererad med Blender 5.3) | Proprietary-Own | Procedurell: tools/blender/slussen.py | Krävs inte |
+| thn-mellanbron-a-lod2 | Skare (genererad med Blender 5.3) | Proprietary-Own | Procedurell: tools/blender/slussen.py | Krävs inte |
+| thn-sluss-portblad-a | Skare (grundform: AI-utkast från Meshy i lågpoly; klassad, materialsatt, snö och LOD i Blender 5.3) | CC-BY-4.0 | AI-utkast (Meshy): tools/blender/import_fyllnad.py | Skare-projektet, genererad med Meshy (meshy.ai) |
+| thn-sluss-portblad-a-lod1 | Skare (grundform: AI-utkast från Meshy i lågpoly; klassad, materialsatt, snö och LOD i Blender 5.3) | CC-BY-4.0 | AI-utkast (Meshy): tools/blender/import_fyllnad.py | Skare-projektet, genererad med Meshy (meshy.ai) |
+| thn-sluss-hytt-a | Skare (grundform: AI-utkast från Meshy i lågpoly; klassad, materialsatt, snö och LOD i Blender 5.3) | CC-BY-4.0 | AI-utkast (Meshy): tools/blender/import_fyllnad.py | Skare-projektet, genererad med Meshy (meshy.ai) |
+| thn-sluss-hytt-a-lod1 | Skare (grundform: AI-utkast från Meshy i lågpoly; klassad, materialsatt, snö och LOD i Blender 5.3) | CC-BY-4.0 | AI-utkast (Meshy): tools/blender/import_fyllnad.py | Skare-projektet, genererad med Meshy (meshy.ai) |
+| thn-sluss-magasin-a | Skare (grundform: AI-utkast från Meshy i lågpoly; klassad, materialsatt, snö och LOD i Blender 5.3) | CC-BY-4.0 | AI-utkast (Meshy): tools/blender/import_fyllnad.py | Skare-projektet, genererad med Meshy (meshy.ai) |
+| thn-sluss-magasin-a-lod1 | Skare (grundform: AI-utkast från Meshy i lågpoly; klassad, materialsatt, snö och LOD i Blender 5.3) | CC-BY-4.0 | AI-utkast (Meshy): tools/blender/import_fyllnad.py | Skare-projektet, genererad med Meshy (meshy.ai) |
+| thn-sluss-stenvalvsbro-a | Skare (grundform: AI-utkast från Meshy i lågpoly; klassad, materialsatt, snö och LOD i Blender 5.3) | CC-BY-4.0 | AI-utkast (Meshy): tools/blender/import_fyllnad.py | Skare-projektet, genererad med Meshy (meshy.ai) |
+| thn-sluss-stenvalvsbro-a-lod1 | Skare (grundform: AI-utkast från Meshy i lågpoly; klassad, materialsatt, snö och LOD i Blender 5.3) | CC-BY-4.0 | AI-utkast (Meshy): tools/blender/import_fyllnad.py | Skare-projektet, genererad med Meshy (meshy.ai) |
+| thn-gd-kammarmur-a | Skare (genererad med Blender 5.3) | Proprietary-Own | Procedurell: tools/blender/slussen.py | Krävs inte |
+| thn-gd-kammarmur-a-lod1 | Skare (genererad med Blender 5.3) | Proprietary-Own | Procedurell: tools/blender/slussen.py | Krävs inte |
+| thn-gd-kammarmur-b | Skare (genererad med Blender 5.3) | Proprietary-Own | Procedurell: tools/blender/slussen.py | Krävs inte |
+| thn-gd-kammarmur-b-lod1 | Skare (genererad med Blender 5.3) | Proprietary-Own | Procedurell: tools/blender/slussen.py | Krävs inte |
+| thn-gd-porthuvud-a | Skare (genererad med Blender 5.3) | Proprietary-Own | Procedurell: tools/blender/slussen.py | Krävs inte |
+| thn-gd-porthuvud-a-lod1 | Skare (genererad med Blender 5.3) | Proprietary-Own | Procedurell: tools/blender/slussen.py | Krävs inte |
+| thn-gd-portblad-a | Skare (genererad med Blender 5.3) | Proprietary-Own | Procedurell: tools/blender/slussen.py | Krävs inte |
+| thn-gd-portblad-a-lod1 | Skare (genererad med Blender 5.3) | Proprietary-Own | Procedurell: tools/blender/slussen.py | Krävs inte |
+| thn-gd-bostad-a | Skare (genererad med Blender 5.3) | Proprietary-Own | Procedurell: tools/blender/slussen.py | Krävs inte |
+| thn-gd-bostad-a-lod1 | Skare (genererad med Blender 5.3) | Proprietary-Own | Procedurell: tools/blender/slussen.py | Krävs inte |
+| thn-gd-trabro-a | Skare (genererad med Blender 5.3) | Proprietary-Own | Procedurell: tools/blender/slussen.py | Krävs inte |
+| thn-gd-trabro-a-lod1 | Skare (genererad med Blender 5.3) | Proprietary-Own | Procedurell: tools/blender/slussen.py | Krävs inte |
+| thn-kapstan-a | Skare (grundform: AI-utkast från Meshy i lågpoly; klassad, materialsatt, snö och LOD i Blender 5.3) | CC-BY-4.0 | AI-utkast (Meshy): tools/blender/import_fyllnad.py | Skare-projektet, genererad med Meshy (meshy.ai) |
+| thn-kapstan-a-lod1 | Skare (grundform: AI-utkast från Meshy i lågpoly; klassad, materialsatt, snö och LOD i Blender 5.3) | CC-BY-4.0 | AI-utkast (Meshy): tools/blender/import_fyllnad.py | Skare-projektet, genererad med Meshy (meshy.ai) |
+| thn-kanalracke-a | Skare (grundform: AI-utkast från Meshy i lågpoly; klassad, materialsatt, snö och LOD i Blender 5.3) | CC-BY-4.0 | AI-utkast (Meshy): tools/blender/import_fyllnad.py | Skare-projektet, genererad med Meshy (meshy.ai) |
+| thn-kanalracke-a-lod1 | Skare (grundform: AI-utkast från Meshy i lågpoly; klassad, materialsatt, snö och LOD i Blender 5.3) | CC-BY-4.0 | AI-utkast (Meshy): tools/blender/import_fyllnad.py | Skare-projektet, genererad med Meshy (meshy.ai) |
+| thn-vaktkur-a | Skare (grundform: AI-utkast från Meshy i lågpoly; klassad, materialsatt, snö och LOD i Blender 5.3) | CC-BY-4.0 | AI-utkast (Meshy): tools/blender/import_fyllnad.py | Skare-projektet, genererad med Meshy (meshy.ai) |
+| thn-vaktkur-a-lod1 | Skare (grundform: AI-utkast från Meshy i lågpoly; klassad, materialsatt, snö och LOD i Blender 5.3) | CC-BY-4.0 | AI-utkast (Meshy): tools/blender/import_fyllnad.py | Skare-projektet, genererad med Meshy (meshy.ai) |
+| thn-arbetsbat-a | Skare (grundform: AI-utkast från Meshy i lågpoly; klassad, materialsatt, snö och LOD i Blender 5.3) | CC-BY-4.0 | AI-utkast (Meshy): tools/blender/import_fyllnad.py | Skare-projektet, genererad med Meshy (meshy.ai) |
+| thn-arbetsbat-a-lod1 | Skare (grundform: AI-utkast från Meshy i lågpoly; klassad, materialsatt, snö och LOD i Blender 5.3) | CC-BY-4.0 | AI-utkast (Meshy): tools/blender/import_fyllnad.py | Skare-projektet, genererad med Meshy (meshy.ai) |
+| thn-gd-riststen-a | Skare (genererad med Blender 5.3) | Proprietary-Own | Procedurell: tools/blender/slussen.py | Krävs inte |
+| thn-gd-riststen-a-lod1 | Skare (genererad med Blender 5.3) | Proprietary-Own | Procedurell: tools/blender/slussen.py | Krävs inte |

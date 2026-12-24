@@ -1,0 +1,1 @@
+var e=[`sv`,`en`];function t(e){return e===`sv`||e===`en`}var n={sv:`Svenska`,en:`English`},r={sv:`Decimalkomma · 21 nov.`,en:`Decimal point · 21 Nov`},i={sv:new Intl.PluralRules(`sv-SE`),en:new Intl.PluralRules(`en-GB`)};function a(e,t,n){return i[e].select(t)===`one`?n.one:n.other}export{a,t as i,r as n,n as r,e as t};

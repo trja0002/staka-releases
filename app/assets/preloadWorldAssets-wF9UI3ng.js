@@ -1,1 +1,0 @@
-import{$a as e,Lr as t,O as n,qt as r}from"./app-shared-BfVitL-Z.js";function i(i){r(i),n(e(t(i).environment))}export{i as preloadWorldAssets};
